@@ -1,31 +1,52 @@
 import { defineConfig } from 'vite';
-import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+import sharp from 'sharp';
 
-// Embed the four app screenshots, including the video poster, to avoid
-// production hosting issues with URL-encoded file names.
-const screenshots = [
-  'WhatsApp Image 2026-11-26 at 21.47.39.jpeg',
-  'WhatsApp Image 2026-11-26 at 21.47.47.jpeg',
-  'WhatsApp Image 2026-11-26 at 21.47.58.jpeg',
-  'WhatsApp Image 2026-11-26 at 21.48.09.jpeg'
+const sources = [
+  ['WhatsApp Image 2026-11-26 at 21.47.39.jpeg', 'app-inicio', 600, 82],
+  ['WhatsApp Image 2026-11-26 at 21.47.47.jpeg', 'app-quiz', 540, 82],
+  ['WhatsApp Image 2026-11-26 at 21.47.58.jpeg', 'app-ebook', 540, 82],
+  ['WhatsApp Image 2026-11-26 at 21.48.09.jpeg', 'app-receitas', 540, 82],
+  ['imagem ceia.png', 'ceia', 800, 80],
+  ['imagem video aulas.png', 'videoaulas', 800, 80],
+  ['imagem podcast.png', 'podcasts', 800, 80]
 ];
-export default defineConfig({
-  plugins: [{
-    name: 'inline-app-screenshots',
-    transformIndexHtml: {
-      order: 'pre',
-      handler(html) {
-        for (const file of screenshots) {
-          const path = '/app-media/' + encodeURIComponent(file);
-          const bytes = readFileSync(fileURLToPath(new URL('./public/app-media/' + file, import.meta.url)));
-          const inline = 'data:image/jpeg;base64,' + bytes.toString('base64');
-          for (const attr of ['src', 'poster']) {
-            html = html.replaceAll(attr + '="' + path + '"', attr + '="' + inline + '"');
+
+export default defineConfig(({ command }) => {
+  const production = command === 'build';
+  let prepared;
+  function prepare() {
+    if (!prepared) prepared = Promise.all(sources.map(async ([file, name, width, quality]) => {
+      const input = fileURLToPath(new URL('./public/app-media/' + encodeURIComponent(file), import.meta.url));
+      const { data, info } = await sharp(input).rotate().resize({ width, withoutEnlargement: true }).webp({ quality }).toBuffer({ resolveWithObject: true });
+      const hash = createHash('sha256').update(data).digest('hex').slice(0, 12);
+      return { original: '/app-media/' + encodeURIComponent(file), output: 'assets/' + name + '-' + hash + '.webp', data, width: info.width, height: info.height };
+    }));
+    return prepared;
+  }
+  return {
+    plugins: [{
+      name: 'optimized-christmas-media',
+      async buildStart() {
+        if (!production) return;
+        for (const asset of await prepare()) this.emitFile({ type: 'asset', fileName: asset.output, source: asset.data });
+      },
+      transformIndexHtml: {
+        order: 'post',
+        async handler(html) {
+          for (const asset of await prepare()) {
+            const url = production ? '/' + asset.output : 'data:image/webp;base64,' + asset.data.toString('base64');
+            html = html.replace(/<img\b[^>]*>/g, tag => {
+              if (!tag.includes('src="' + asset.original + '"')) return tag;
+              return tag.replace('src="' + asset.original + '"', 'src="' + url + '" width="' + asset.width + '" height="' + asset.height + '"');
+            });
+            html = html.replaceAll('poster="' + asset.original + '"', 'poster="' + url + '"');
+            if (production) html = html.replaceAll('href="' + asset.original + '"', 'href="' + url + '"');
           }
+          return html;
         }
-        return html;
       }
-    }
-  }]
+    }]
+  };
 });
