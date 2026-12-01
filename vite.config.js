@@ -2,19 +2,29 @@ import { defineConfig } from 'vite';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-// Embed the original hero screenshot during the HTML transform, avoiding
-// a separate request for a public asset with spaces in its file name.
-const heroFile = 'WhatsApp Image 2026-11-26 at 21.47.39.jpeg';
-const heroPath = '/app-media/' + encodeURIComponent(heroFile);
+// Embed the four app screenshots, including the video poster, to avoid
+// production hosting issues with URL-encoded file names.
+const screenshots = [
+  'WhatsApp Image 2026-11-26 at 21.47.39.jpeg',
+  'WhatsApp Image 2026-11-26 at 21.47.47.jpeg',
+  'WhatsApp Image 2026-11-26 at 21.47.58.jpeg',
+  'WhatsApp Image 2026-11-26 at 21.48.09.jpeg'
+];
 export default defineConfig({
   plugins: [{
-    name: 'inline-original-app-screenshot',
+    name: 'inline-app-screenshots',
     transformIndexHtml: {
       order: 'pre',
       handler(html) {
-        const bytes = readFileSync(fileURLToPath(new URL('./public/app-media/' + heroFile, import.meta.url)));
-        const inline = 'data:image/jpeg;base64,' + bytes.toString('base64');
-        return html.replaceAll('src="' + heroPath + '"', 'src="' + inline + '"');
+        for (const file of screenshots) {
+          const path = '/app-media/' + encodeURIComponent(file);
+          const bytes = readFileSync(fileURLToPath(new URL('./public/app-media/' + file, import.meta.url)));
+          const inline = 'data:image/jpeg;base64,' + bytes.toString('base64');
+          for (const attr of ['src', 'poster']) {
+            html = html.replaceAll(attr + '="' + path + '"', attr + '="' + inline + '"');
+          }
+        }
+        return html;
       }
     }
   }]
