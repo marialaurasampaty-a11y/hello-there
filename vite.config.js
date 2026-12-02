@@ -39,7 +39,11 @@ export default defineConfig(({ command }) => {
             const url = production ? '/' + asset.output : 'data:image/webp;base64,' + asset.data.toString('base64');
             html = html.replace(/<img\b[^>]*>/g, tag => {
               if (!tag.includes('src="' + asset.original + '"')) return tag;
-              return tag.replace('src="' + asset.original + '"', 'src="' + url + '" width="' + asset.width + '" height="' + asset.height + '"');
+              // The first-fold screenshot must work even if the CDN misses an emitted asset.
+              // Inline only this compressed image, leaving all other images cacheable.
+              const hero = asset.original.includes('21.47.39.jpeg') && tag.includes('fetchpriority="auto"');
+              const source = hero ? 'data:image/webp;base64,' + asset.data.toString('base64') : url;
+              return tag.replace('src="' + asset.original + '"', 'src="' + source + '" width="' + asset.width + '" height="' + asset.height + '"');
             });
             html = html.replaceAll('poster="' + asset.original + '"', 'poster="' + url + '"');
             if (production) html = html.replaceAll('href="' + asset.original + '"', 'href="' + url + '"');
