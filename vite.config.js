@@ -21,7 +21,8 @@ export default defineConfig(({ command }) => {
       const input = fileURLToPath(new URL('./public/app-media/' + encodeURIComponent(file), import.meta.url));
       const { data, info } = await sharp(input).rotate().resize({ width, withoutEnlargement: true }).webp({ quality }).toBuffer({ resolveWithObject: true });
       const hash = createHash('sha256').update(data).digest('hex').slice(0, 12);
-      return { original: '/app-media/' + encodeURIComponent(file), output: 'assets/' + name + '-' + hash + '.webp', data, width: info.width, height: info.height };
+      const jpeg = name === 'app-inicio' ? await sharp(data).jpeg({ quality: 85 }).toBuffer() : null;
+      return { jpeg, original: '/app-media/' + encodeURIComponent(file), output: 'assets/' + name + '-' + hash + '.webp', data, width: info.width, height: info.height };
     }));
     return prepared;
   }
@@ -41,8 +42,8 @@ export default defineConfig(({ command }) => {
               if (!tag.includes('src="' + asset.original + '"')) return tag;
               // The first-fold screenshot must work even if the CDN misses an emitted asset.
               // Inline only this compressed image, leaving all other images cacheable.
-              const hero = asset.original.includes('21.47.39.jpeg') && tag.includes('fetchpriority="auto"');
-              const source = hero ? 'data:image/webp;base64,' + asset.data.toString('base64') : url;
+              const hero = asset.original.includes('21.47.39.jpeg') && !tag.includes('loading="lazy"');
+              const source = hero ? 'data:image/jpeg;base64,' + asset.jpeg.toString('base64') : url;
               return tag.replace('src="' + asset.original + '"', 'src="' + source + '" width="' + asset.width + '" height="' + asset.height + '"');
             });
             html = html.replaceAll('poster="' + asset.original + '"', 'poster="' + url + '"');
