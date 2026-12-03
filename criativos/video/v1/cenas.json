@@ -1,0 +1,18 @@
+{
+  "preco": "$9.90",
+  "selo_linha1": "ONLY",
+  "selo_linha3": "one-time payment",
+  "frase_topo": ["3RD GRADE MATH GAMES", "READY TO PRINT & PLAY"],
+  "botao": "GET INSTANT ACCESS",
+  "cauda_s": 1.5,
+  "cenas": [
+    {"palavra_idx": 0,  "palavra": "Mom,",    "arquivo": "gravacoes/cena_atividade.mp4",  "ss": 0.0,  "trecho": "Mom, your third grader can master math"},
+    {"palavra_idx": 7,  "palavra": "just",    "arquivo": "gravacoes/cena_pintando.mp4",   "ss": 0.1,  "trecho": "just by playing"},
+    {"palavra_idx": 10, "palavra": "away",    "arquivo": "gravacoes/cena_jogo.mp4",       "ss": 0.6,  "trecho": "away from screens"},
+    {"palavra_idx": 13, "palavra": "These",   "arquivo": "gravacoes/pdf_rolagem.mp4",     "ss": 0.4,  "trecho": "These math games are ready to go"},
+    {"palavra_idx": 20, "palavra": "just",    "arquivo": "gravacoes/cena_impressora.mp4", "ss": 0.3,  "trecho": "just print"},
+    {"palavra_idx": 22, "palavra": "and",     "arquivo": "gravacoes/cena_cartas.mp4",     "ss": 0.3,  "trecho": "and play at home"},
+    {"palavra_idx": 26, "palavra": "Over",    "arquivo": "gravacoes/mockup_hero.mp4",     "ss": 0.0,  "trecho": "Over one hundred games for one tiny"},
+    {"palavra_idx": 33, "palavra": "price.",  "card": true,                                           "trecho": "price. Tap the link and grab yours now."}
+  ]
+}

@@ -1,0 +1,207 @@
+[
+ {
+  "palavra": "Mom,",
+  "ini": 0.0,
+  "fim": 0.42
+ },
+ {
+  "palavra": "your",
+  "ini": 0.42,
+  "fim": 0.58
+ },
+ {
+  "palavra": "third",
+  "ini": 0.58,
+  "fim": 0.9
+ },
+ {
+  "palavra": "grader",
+  "ini": 0.9,
+  "fim": 1.22
+ },
+ {
+  "palavra": "can",
+  "ini": 1.22,
+  "fim": 1.42
+ },
+ {
+  "palavra": "master",
+  "ini": 1.42,
+  "fim": 1.83
+ },
+ {
+  "palavra": "math",
+  "ini": 1.83,
+  "fim": 2.21
+ },
+ {
+  "palavra": "just",
+  "ini": 2.21,
+  "fim": 2.52
+ },
+ {
+  "palavra": "by",
+  "ini": 2.52,
+  "fim": 2.66
+ },
+ {
+  "palavra": "playing,",
+  "ini": 2.66,
+  "fim": 3.16
+ },
+ {
+  "palavra": "away",
+  "ini": 3.21,
+  "fim": 3.48
+ },
+ {
+  "palavra": "from",
+  "ini": 3.48,
+  "fim": 3.65
+ },
+ {
+  "palavra": "screens.",
+  "ini": 3.65,
+  "fim": 4.26
+ },
+ {
+  "palavra": "These",
+  "ini": 4.26,
+  "fim": 4.53
+ },
+ {
+  "palavra": "math",
+  "ini": 4.53,
+  "fim": 4.83
+ },
+ {
+  "palavra": "games",
+  "ini": 4.83,
+  "fim": 5.15
+ },
+ {
+  "palavra": "are",
+  "ini": 5.15,
+  "fim": 5.22
+ },
+ {
+  "palavra": "ready",
+  "ini": 5.22,
+  "fim": 5.47
+ },
+ {
+  "palavra": "to",
+  "ini": 5.47,
+  "fim": 5.56
+ },
+ {
+  "palavra": "go:",
+  "ini": 5.56,
+  "fim": 5.87
+ },
+ {
+  "palavra": "just",
+  "ini": 5.91,
+  "fim": 6.17
+ },
+ {
+  "palavra": "print",
+  "ini": 6.17,
+  "fim": 6.52
+ },
+ {
+  "palavra": "and",
+  "ini": 6.52,
+  "fim": 6.66
+ },
+ {
+  "palavra": "play",
+  "ini": 6.66,
+  "fim": 6.87
+ },
+ {
+  "palavra": "at",
+  "ini": 6.87,
+  "fim": 6.95
+ },
+ {
+  "palavra": "home.",
+  "ini": 6.95,
+  "fim": 7.28
+ },
+ {
+  "palavra": "Over",
+  "ini": 7.33,
+  "fim": 7.53
+ },
+ {
+  "palavra": "one",
+  "ini": 7.53,
+  "fim": 7.72
+ },
+ {
+  "palavra": "hundred",
+  "ini": 7.72,
+  "fim": 8.05
+ },
+ {
+  "palavra": "games",
+  "ini": 8.05,
+  "fim": 8.45
+ },
+ {
+  "palavra": "for",
+  "ini": 8.45,
+  "fim": 8.55
+ },
+ {
+  "palavra": "one",
+  "ini": 8.55,
+  "fim": 8.8
+ },
+ {
+  "palavra": "tiny",
+  "ini": 8.8,
+  "fim": 9.16
+ },
+ {
+  "palavra": "price.",
+  "ini": 9.16,
+  "fim": 9.63
+ },
+ {
+  "palavra": "Tap",
+  "ini": 9.63,
+  "fim": 9.94
+ },
+ {
+  "palavra": "the",
+  "ini": 9.94,
+  "fim": 10.04
+ },
+ {
+  "palavra": "link",
+  "ini": 10.04,
+  "fim": 10.36
+ },
+ {
+  "palavra": "and",
+  "ini": 10.36,
+  "fim": 10.49
+ },
+ {
+  "palavra": "grab",
+  "ini": 10.49,
+  "fim": 10.8
+ },
+ {
+  "palavra": "yours",
+  "ini": 10.8,
+  "fim": 11.13
+ },
+ {
+  "palavra": "now.",
+  "ini": 11.13,
+  "fim": 11.5
+ }
+]
