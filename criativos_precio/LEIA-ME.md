@@ -4,7 +4,7 @@
 **Prévia aprovada:** `video/v1/previa_15s_precio_rentable_v1.mp4`
 **Página de vendas:** https://aprimorione.com.br/precio-rentable
 
-- Frase do topo: **¿CUÁNTO COBRAR POR TUS PRODUCTOS?** (branco) / **DESCÚBRELO EN 10 MINUTOS** (amarelo)
+- Frase do topo: **¿CUÁNTO COBRAR POR TUS PRODUCTOS?** (branco) / **DESCÚBRELO EN 1 MINUTO** (amarelo)
 - Card final: selo **SOLO / US$12,90 / pago único**, botão **QUIERO MI ACCESO**
 - Narração: ElevenLabs (enviada por você), silêncios cortados (48,77 s → 46,23 s), tempos por palavra com Whisper (`palavras.json`)
 
