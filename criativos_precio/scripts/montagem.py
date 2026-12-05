@@ -40,8 +40,8 @@ def load_frames(c):
     assert fr, path; return fr
 
 # ---------------- frase fixa do topo
-def top_box():
-    l1, l2 = CFG['frase_topo']; f = font('Fredoka-Bold.ttf', 74)
+def top_box(linhas=None):
+    l1, l2 = linhas or CFG['frase_topo']; f = font('Fredoka-Bold.ttf', 74)
     d0 = ImageDraw.Draw(Image.new('RGB', (1, 1))); w = max(d0.textlength(l1, f), d0.textlength(l2, f))
     while w > 900: f = font('Fredoka-Bold.ttf', f.size - 2); w = max(d0.textlength(l1, f), d0.textlength(l2, f))
     bw, bh = int(w + 90), 214; cy = 380
@@ -52,6 +52,8 @@ def top_box():
     d.text((VW / 2, cy - 46), l1, font=f, fill=WHITE, anchor='mm'); d.text((VW / 2, cy + 48), l2, font=f, fill=YELLOW, anchor='mm')
     return im
 TOP = top_box()
+# frase de abertura opcional na caixa do topo (ex.: gancho nos primeiros segundos), depois volta à frase fixa
+INI = CFG.get('frase_inicio'); TOP_INI = top_box(INI['linhas']) if INI else None
 
 # ---------------- legenda (blocos de até 3 palavras, quebra na pontuação)
 def blocks():
@@ -158,7 +160,7 @@ def frame(t):
         cw, ch = VW / z, VH / z
         im = base.crop((int((VW - cw) / 2), int((VH - ch) / 2), int((VW + cw) / 2), int((VH + ch) / 2))).resize((VW, VH), Image.BICUBIC).convert('RGBA')
         cap_y = CFG.get('legenda_y', 1290)
-    im.alpha_composite(TOP)
+    im.alpha_composite(TOP_INI if INI and t < INI['ate_s'] else TOP)
     cap = caption_at(t)
     if cap is not None: im.alpha_composite(cap, (0, cap_y - cap.height // 2))
     return im.convert('RGB')
