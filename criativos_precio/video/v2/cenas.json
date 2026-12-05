@@ -3,7 +3,7 @@
  "selo_linha1": "SOLO",
  "selo_linha3": "pago único",
  "frase_topo": [
-  "¿CUÁNTO COBRAR POR TUS PRODUCTOS?",
+  "¿ESTÁS COBRANDO DE MENOS?",
   "DESCÚBRELO EN 1 MINUTO"
  ],
  "botao": "QUIERO MI ACCESO",
@@ -12,6 +12,7 @@
   24,
   98
  ],
+ "legenda_y": 1640,
  "cauda_s": 1.5,
  "cenas": [
   {

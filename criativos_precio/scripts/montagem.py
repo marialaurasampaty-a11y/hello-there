@@ -157,7 +157,7 @@ def frame(t):
         if c['t0'] > 0: z *= 1 + 0.08 * max(0, 1 - (t - c['t0']) / 0.18)
         cw, ch = VW / z, VH / z
         im = base.crop((int((VW - cw) / 2), int((VH - ch) / 2), int((VW + cw) / 2), int((VH + ch) / 2))).resize((VW, VH), Image.BICUBIC).convert('RGBA')
-        cap_y = 1290
+        cap_y = CFG.get('legenda_y', 1290)
     im.alpha_composite(TOP)
     cap = caption_at(t)
     if cap is not None: im.alpha_composite(cap, (0, cap_y - cap.height // 2))
