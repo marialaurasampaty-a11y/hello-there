@@ -127,3 +127,59 @@ python3 scripts/audio_synth.py 53 v2
 python3 scripts/montagem.py v2 --ate 15   # prévia
 python3 scripts/montagem.py v2            # vídeo final
 ```
+
+
+---
+
+# v3: UGC "Si compras un producto por 10…" (espanhol)
+
+**Vídeo final:** `video/v3/criativo_precio_rentable_v3.mp4` (1080×1920, 30 fps, H.264, 52,98 s)
+**Prévia aprovada:** `video/v3/previa_15s_precio_rentable_v3.mp4`
+
+- Frase do topo de 0 a 5,8 s: **¿ESTÁS PERDIENDO DINERO?** / **ENTONCES MIRA ESTO**; depois: **¿ESTÁS PERDIENDO DINERO?** / **DESCÚBRELO EN 1 MINUTO** (`frase_inicio` no `cenas.json`)
+- Card final: selo **SOLO / US$12,90 / pago único**, botão **QUIERO MI ACCESO**; legenda em y=1640
+- Narração = áudio do próprio vídeo da UGC (`gravacoes/ugc3_original.mp4`): 56,08 s → 51,48 s após cortar silêncios; `gravacoes/ugc3_cortado.mp4` com os mesmos cortes
+- Clipes do TikTok: os mesmos 5 da v2 (`clips_tiktok/v2/`), em outros trechos
+- Áudio: voz -16,0 LUFS (pico -1,5 dBTP); mix final -16,0 LUFS, pico -3,9 dBFS
+
+## Clipes usados (ordem no vídeo)
+| Início | Trecho da fala | Clipe | Origem |
+|---|---|---|---|
+| 0.00 s | Si compras un producto por 10 | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 1.60 s | y lo vendes por 20, | `clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4` (ss 16.0) | TikTok @thevelvetbudget (7255010765965479210) |
+| 3.42 s | eso no significa que estés ganando 10, | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 5.80 s | y este error puede destruir | `clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4` (ss 9.0) | TikTok @thevelvetbudget (7255010765965479210) |
+| 7.62 s | la rentabilidad de un negocio. | `clips_tiktok/v2/t5_thevelvetbudget_7531041790879649054.mp4` (ss 26.0) | TikTok @thevelvetbudget (7531041790879649054) |
+| 9.40 s | Uno de los errores más comunes de los | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 11.34 s | emprendedores es | `clips_tiktok/v2/t2_thevelvetbudget_7325549675342236971.mp4` (ss 40.0) | TikTok @thevelvetbudget (7325549675342236971) |
+| 12.56 s | fijar sus precios copiando | `clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4` (ss 22.0) | TikTok @thevelvetbudget (7255010765965479210) |
+| 14.24 s | a la competencia | `clips_tiktok/v2/t3_thebudgetmom_7203455767817571627.mp4` (ss 26.0) | TikTok @thebudgetmom (7203455767817571627) |
+| 15.18 s | o simplemente | `clips_tiktok/v2/t4_epargnorama_7476906238056369430.mp4` (ss 10.0) | TikTok @epargnorama (7476906238056369430) |
+| 15.96 s | adivinando | `clips_tiktok/v2/t5_thevelvetbudget_7531041790879649054.mp4` (ss 20.0) | TikTok @thevelvetbudget (7531041790879649054) |
+| 16.84 s | cuánto cobrar. | `clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4` (ss 30.0) | TikTok @thevelvetbudget (7255010765965479210) |
+| 17.92 s | El problema es que vender mucho | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 19.80 s | no significa | `clips_tiktok/v2/t5_thevelvetbudget_7531041790879649054.mp4` (ss 35.0) | TikTok @thevelvetbudget (7531041790879649054) |
+| 20.80 s | ganar dinero. | `clips_tiktok/v2/t4_epargnorama_7476906238056369430.mp4` (ss 60.0) | TikTok @epargnorama (7476906238056369430) |
+| 21.70 s | Por eso existe Precio Rentable, | `gravacoes/app_notebook.mp4` (ss 0.5) | gravação sua / mockup próprio |
+| 23.84 s | una aplicación diseñada para ayudarte a | `gravacoes/app_celular_mao.mp4` (ss 3.0) | gravação sua / mockup próprio |
+| 26.06 s | definir precios de venta | `gravacoes/app_rolagem_tela.mp4` (ss 0.0) | gravação sua / mockup próprio |
+| 27.52 s | teniendo en cuenta tus costos | `gravacoes/app_celular_mao.mp4` (ss 6.0) | gravação sua / mockup próprio |
+| 29.36 s | y el margen de ganancia | `gravacoes/app_rolagem_tela.mp4` (ss 4.0) | gravação sua / mockup próprio |
+| 30.64 s | que deseas obtener. | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 31.92 s | Sin complicarte con fórmulas difíciles | `clips_tiktok/v2/t2_thevelvetbudget_7325549675342236971.mp4` (ss 60.0) | TikTok @thevelvetbudget (7325549675342236971) |
+| 34.16 s | ni perder tiempo | `clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4` (ss 33.0) | TikTok @thevelvetbudget (7255010765965479210) |
+| 35.10 s | haciendo cálculos interminables, | `gravacoes/app_rolagem_tela.mp4` (ss 12.0) | gravação sua / mockup próprio |
+| 37.02 s | porque el objetivo de tener un negocio no es solamente vender, | `gravacoes/ugc3_cortado.mp4` (mesmo tempo da fala) | UGC (seu vídeo), cortado igual à narração: sincronia labial |
+| 40.56 s | sino ganar dinero con cada venta. | `gravacoes/mockup_hero.mp4` (ss 0.0) | gravação sua / mockup próprio |
+| 42.86 s | Haz clic en el botón de abajo, accede a Precio Rentable y deja de adivinar cuánto cobrar por tus productos. Empieza a vender con estrategia. | card final (CTA) | gerado na montagem |
+
+## Como regerar a v3
+```
+ffmpeg -i gravacoes/ugc3_original.mp4 -vn -ac 1 -ar 48000 video/v3/narracao_original.wav
+python3 scripts/cut_silence.py video/v3/narracao_original.wav video/v3/narracao_cortada.wav
+python3 scripts/transcrever.py video/v3/narracao_cortada.wav video/v3/palavras_whisper.json
+python3 scripts/ugc_cortar.py video/v3/narracao_original.wav gravacoes/ugc3_original.mp4 gravacoes/ugc3_cortado.mp4 0
+python3 scripts/audio_synth.py 55 v3
+python3 scripts/montagem.py v3 --ate 15   # prévia
+python3 scripts/montagem.py v3            # vídeo final
+```
