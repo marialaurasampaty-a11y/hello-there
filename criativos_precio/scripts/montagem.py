@@ -29,9 +29,9 @@ CUTS = [c['t0'] for c in CFG['cenas'][1:]]
 
 def load_frames(c):
     path = os.path.join(ROOT, c['arquivo']); n = int(math.ceil((c['t1'] - c['t0']) * FPS)) + 2
-    z, cy = c.get('zoom', 1.0), c.get('cy', 0.5)   # zoom/recorte vertical por cena (esconder legenda/rosto do clipe)
+    z, cy, cx = c.get('zoom', 1.0), c.get('cy', 0.5), c.get('cx', 0.5)   # zoom/recorte vertical por cena (esconder legenda/rosto do clipe)
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(c['ss']), '-i', path, '-frames:v', str(n), '-vf',
-                          f'scale={int(VW * z)}:{int(VH * z)}:force_original_aspect_ratio=increase,crop={VW}:{VH}:(iw-{VW})/2:(ih-{VH})*{cy},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+                          f'scale={int(VW * z)}:{int(VH * z)}:force_original_aspect_ratio=increase,crop={VW}:{VH}:(iw-{VW})*{cx}:(ih-{VH})*{cy},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     fr = [Image.frombuffer('RGB', (VW, VH), raw[i:i + VW * VH * 3]) for i in range(0, len(raw) - VW * VH * 3 + 1, VW * VH * 3)]
     assert fr, path; return fr
 

@@ -1,38 +1,217 @@
 {
-  "preco": "US$12,90",
-  "selo_linha1": "SOLO",
-  "selo_linha3": "pago único",
-  "frase_topo": ["¿CUÁNTO COBRAR POR TUS PRODUCTOS?", "DESCÚBRELO EN 10 MINUTOS"],
-  "botao": "QUIERO MI ACCESO",
-  "cor_caixa": [128, 24, 98],
-  "cauda_s": 1.5,
-  "cenas": [
-    {"palavra_idx": 0,   "palavra": "Cuidado,",      "arquivo": "clips_tiktok/tt1_moshicandles_7357412078426148102.mp4",    "ss": 7.0,  "trecho": "Cuidado, puedes estar vendiendo"},
-    {"palavra_idx": 4,   "palavra": "todos",         "arquivo": "clips_tiktok/tt2_leomi.pe_7660325270762556693.mp4",       "ss": 5.0,  "trecho": "todos los días y"},
-    {"palavra_idx": 8,   "palavra": "perdiendo",     "arquivo": "clips_tiktok/tt3_realmcandles.ca_6932500078846364933.mp4", "ss": 8.0,  "trecho": "perdiendo dinero con cada venta"},
-    {"palavra_idx": 13,  "palavra": "sin",           "arquivo": "clips_tiktok/tt1_moshicandles_7357412078426148102.mp4",    "ss": 22.0, "trecho": "sin darte cuenta."},
-    {"palavra_idx": 16,  "palavra": "Uno",           "arquivo": "clips_tiktok/tt5_lostipsdeluci_7320190184782417158.mp4",   "ss": 56.0, "trecho": "Uno de los errores más comunes de los"},
-    {"palavra_idx": 24,  "palavra": "emprendedores", "arquivo": "clips_tiktok/tt2_leomi.pe_7660325270762556693.mp4",       "ss": 12.0, "trecho": "emprendedores es"},
-    {"palavra_idx": 26,  "palavra": "fijar",         "arquivo": "clips_tiktok/tt4_grupopercy_7551422170853870860.mp4",      "ss": 8.0,  "zoom": 1.3, "cy": 0.4, "trecho": "fijar sus precios copiando"},
-    {"palavra_idx": 30,  "palavra": "a",             "arquivo": "clips_tiktok/tt1_moshicandles_7357412078426148102.mp4",    "ss": 30.0, "trecho": "a la competencia"},
-    {"palavra_idx": 33,  "palavra": "o",             "arquivo": "clips_tiktok/tt3_realmcandles.ca_6932500078846364933.mp4", "ss": 13.0, "trecho": "o simplemente"},
-    {"palavra_idx": 35,  "palavra": "adivinando",    "arquivo": "clips_tiktok/tt2_leomi.pe_7660325270762556693.mp4",       "ss": 22.0, "trecho": "adivinando cuánto cobrar."},
-    {"palavra_idx": 38,  "palavra": "El",            "arquivo": "clips_tiktok/tt3_realmcandles.ca_6932500078846364933.mp4", "ss": 44.0, "trecho": "El problema es"},
-    {"palavra_idx": 41,  "palavra": "que",           "arquivo": "clips_tiktok/tt3_realmcandles.ca_6932500078846364933.mp4", "ss": 50.0, "trecho": "que vender mucho"},
-    {"palavra_idx": 44,  "palavra": "no",            "arquivo": "clips_tiktok/tt1_moshicandles_7357412078426148102.mp4",    "ss": 43.5, "trecho": "no significa ganar dinero."},
-    {"palavra_idx": 48,  "palavra": "Por",           "arquivo": "gravacoes/app_notebook.mp4",       "ss": 0.5, "trecho": "Por eso existe Precio Rentable,"},
-    {"palavra_idx": 53,  "palavra": "una",           "arquivo": "gravacoes/app_celular_mao.mp4",    "ss": 0.0, "trecho": "una aplicación diseñada"},
-    {"palavra_idx": 56,  "palavra": "para",          "arquivo": "gravacoes/app_rolagem_tela.mp4",   "ss": 0.0, "trecho": "para ayudarte a definir precios de venta"},
-    {"palavra_idx": 63,  "palavra": "teniendo",      "arquivo": "gravacoes/app_celular_mao.mp4",    "ss": 5.0, "trecho": "teniendo en cuenta tus costos"},
-    {"palavra_idx": 68,  "palavra": "y",             "arquivo": "gravacoes/app_rolagem_tela.mp4",   "ss": 3.0, "trecho": "y el margen de ganancia"},
-    {"palavra_idx": 73,  "palavra": "que",           "arquivo": "gravacoes/app_celular_mao.mp4",    "ss": 9.0, "trecho": "que deseas obtener,"},
-    {"palavra_idx": 76,  "palavra": "sin",           "arquivo": "gravacoes/app_rolagem_tela.mp4",   "ss": 12.0, "trecho": "sin complicarte con fórmulas difíciles"},
-    {"palavra_idx": 81,  "palavra": "ni",            "arquivo": "gravacoes/app_rolagem_tela.mp4",   "ss": 8.0, "trecho": "ni perder tiempo"},
-    {"palavra_idx": 84,  "palavra": "haciendo",      "arquivo": "gravacoes/app_notebook.mp4",       "ss": 4.0, "trecho": "haciendo cálculos interminables."},
-    {"palavra_idx": 87,  "palavra": "Porque",        "arquivo": "clips_tiktok/tt2_leomi.pe_7660325270762556693.mp4",       "ss": 18.0, "trecho": "Porque el objetivo de"},
-    {"palavra_idx": 91,  "palavra": "tener",         "arquivo": "clips_tiktok/tt1_moshicandles_7357412078426148102.mp4",    "ss": 14.0, "trecho": "tener un negocio"},
-    {"palavra_idx": 94,  "palavra": "no",            "arquivo": "clips_tiktok/tt3_realmcandles.ca_6932500078846364933.mp4", "ss": 30.0, "trecho": "no es solamente vender,"},
-    {"palavra_idx": 98,  "palavra": "sino",          "arquivo": "gravacoes/mockup_hero.mp4",        "ss": 0.0, "trecho": "sino ganar dinero con cada venta."},
-    {"palavra_idx": 104, "palavra": "Haz",           "card": true,                                            "trecho": "Haz clic en el botón de abajo... Empieza a vender con estrategia."}
-  ]
+ "preco": "US$12,90",
+ "selo_linha1": "SOLO",
+ "selo_linha3": "pago único",
+ "frase_topo": [
+  "¿CUÁNTO COBRAR POR TUS PRODUCTOS?",
+  "DESCÚBRELO EN 10 MINUTOS"
+ ],
+ "botao": "QUIERO MI ACCESO",
+ "cor_caixa": [
+  128,
+  24,
+  98
+ ],
+ "cauda_s": 1.5,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Cuidado,",
+   "arquivo": "clips_tiktok/tt1_multimarenco2_7621613401810177288.mp4",
+   "ss": 1.4,
+   "trecho": "Cuidado, puedes estar vendiendo"
+  },
+  {
+   "palavra_idx": 4,
+   "palavra": "todos",
+   "arquivo": "clips_tiktok/tt4_budgetwithmie_7155578903786966315.mp4",
+   "ss": 13.5,
+   "trecho": "todos los días y"
+  },
+  {
+   "palavra_idx": 8,
+   "palavra": "perdiendo",
+   "arquivo": "clips_tiktok/tt1_multimarenco2_7621613401810177288.mp4",
+   "ss": 3.6,
+   "trecho": "perdiendo dinero con cada venta"
+  },
+  {
+   "palavra_idx": 13,
+   "palavra": "sin",
+   "arquivo": "clips_tiktok/tt2_novatecs_excel_7320058255516896517.mp4",
+   "ss": 54,
+   "trecho": "sin darte cuenta.",
+   "zoom": 1.5,
+   "cy": 0.42
+  },
+  {
+   "palavra_idx": 16,
+   "palavra": "Uno",
+   "arquivo": "clips_tiktok/tt5_angiecoachdeahorro_7411476658743545120.mp4",
+   "ss": 20.0,
+   "trecho": "Uno de los errores más comunes de los"
+  },
+  {
+   "palavra_idx": 24,
+   "palavra": "emprendedores",
+   "arquivo": "clips_tiktok/tt3_elmatanzer0_7200512804326067462.mp4",
+   "ss": 22,
+   "trecho": "emprendedores es"
+  },
+  {
+   "palavra_idx": 26,
+   "palavra": "fijar",
+   "arquivo": "clips_tiktok/tt2_novatecs_excel_7320058255516896517.mp4",
+   "ss": 42,
+   "trecho": "fijar sus precios copiando",
+   "zoom": 1.5,
+   "cy": 0.42
+  },
+  {
+   "palavra_idx": 30,
+   "palavra": "a",
+   "arquivo": "clips_tiktok/tt5_angiecoachdeahorro_7411476658743545120.mp4",
+   "ss": 30.0,
+   "trecho": "a la competencia"
+  },
+  {
+   "palavra_idx": 33,
+   "palavra": "o",
+   "arquivo": "clips_tiktok/tt3_elmatanzer0_7200512804326067462.mp4",
+   "ss": 26.5,
+   "trecho": "o simplemente"
+  },
+  {
+   "palavra_idx": 35,
+   "palavra": "adivinando",
+   "arquivo": "clips_tiktok/tt4_budgetwithmie_7155578903786966315.mp4",
+   "ss": 0,
+   "trecho": "adivinando cuánto cobrar.",
+   "zoom": 2.0,
+   "cx": 0.0,
+   "cy": 0.0
+  },
+  {
+   "palavra_idx": 38,
+   "palavra": "El",
+   "arquivo": "clips_tiktok/tt2_novatecs_excel_7320058255516896517.mp4",
+   "ss": 84,
+   "trecho": "El problema es",
+   "zoom": 1.5,
+   "cy": 0.42
+  },
+  {
+   "palavra_idx": 41,
+   "palavra": "que",
+   "arquivo": "clips_tiktok/tt1_multimarenco2_7621613401810177288.mp4",
+   "ss": 2.2,
+   "trecho": "que vender mucho"
+  },
+  {
+   "palavra_idx": 44,
+   "palavra": "no",
+   "arquivo": "clips_tiktok/tt3_elmatanzer0_7200512804326067462.mp4",
+   "ss": 31,
+   "trecho": "no significa ganar dinero."
+  },
+  {
+   "palavra_idx": 48,
+   "palavra": "Por",
+   "arquivo": "gravacoes/app_notebook.mp4",
+   "ss": 0.5,
+   "trecho": "Por eso existe Precio Rentable,"
+  },
+  {
+   "palavra_idx": 53,
+   "palavra": "una",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 0.0,
+   "trecho": "una aplicación diseñada"
+  },
+  {
+   "palavra_idx": 56,
+   "palavra": "para",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 0.0,
+   "trecho": "para ayudarte a definir precios de venta"
+  },
+  {
+   "palavra_idx": 63,
+   "palavra": "teniendo",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 5.0,
+   "trecho": "teniendo en cuenta tus costos"
+  },
+  {
+   "palavra_idx": 68,
+   "palavra": "y",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 3.0,
+   "trecho": "y el margen de ganancia"
+  },
+  {
+   "palavra_idx": 73,
+   "palavra": "que",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 9.0,
+   "trecho": "que deseas obtener,"
+  },
+  {
+   "palavra_idx": 76,
+   "palavra": "sin",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 12.0,
+   "trecho": "sin complicarte con fórmulas difíciles"
+  },
+  {
+   "palavra_idx": 81,
+   "palavra": "ni",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 8.0,
+   "trecho": "ni perder tiempo"
+  },
+  {
+   "palavra_idx": 84,
+   "palavra": "haciendo",
+   "arquivo": "gravacoes/app_notebook.mp4",
+   "ss": 4.0,
+   "trecho": "haciendo cálculos interminables."
+  },
+  {
+   "palavra_idx": 87,
+   "palavra": "Porque",
+   "arquivo": "clips_tiktok/tt2_novatecs_excel_7320058255516896517.mp4",
+   "ss": 96,
+   "trecho": "Porque el objetivo de",
+   "zoom": 1.5,
+   "cy": 0.42
+  },
+  {
+   "palavra_idx": 91,
+   "palavra": "tener",
+   "arquivo": "clips_tiktok/tt4_budgetwithmie_7155578903786966315.mp4",
+   "ss": 15,
+   "trecho": "tener un negocio"
+  },
+  {
+   "palavra_idx": 94,
+   "palavra": "no",
+   "arquivo": "clips_tiktok/tt5_angiecoachdeahorro_7411476658743545120.mp4",
+   "ss": 24.6,
+   "trecho": "no es solamente vender,"
+  },
+  {
+   "palavra_idx": 98,
+   "palavra": "sino",
+   "arquivo": "gravacoes/mockup_hero.mp4",
+   "ss": 0.0,
+   "trecho": "sino ganar dinero con cada venta."
+  },
+  {
+   "palavra_idx": 104,
+   "palavra": "Haz",
+   "card": true,
+   "trecho": "Haz clic en el botón de abajo... Empieza a vender con estrategia."
+  }
+ ]
 }
