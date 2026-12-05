@@ -1,0 +1,647 @@
+[
+ {
+  "palavra": "Cuidado,",
+  "ini": 0.0,
+  "fim": 0.54
+ },
+ {
+  "palavra": "puedes",
+  "ini": 0.78,
+  "fim": 0.96
+ },
+ {
+  "palavra": "estar",
+  "ini": 0.96,
+  "fim": 1.34
+ },
+ {
+  "palavra": "vendiendo",
+  "ini": 1.34,
+  "fim": 1.82
+ },
+ {
+  "palavra": "todos",
+  "ini": 1.82,
+  "fim": 2.1
+ },
+ {
+  "palavra": "los",
+  "ini": 2.1,
+  "fim": 2.4
+ },
+ {
+  "palavra": "días",
+  "ini": 2.4,
+  "fim": 2.7
+ },
+ {
+  "palavra": "y",
+  "ini": 2.7,
+  "fim": 3.02
+ },
+ {
+  "palavra": "perdiendo",
+  "ini": 3.02,
+  "fim": 3.42
+ },
+ {
+  "palavra": "dinero",
+  "ini": 3.42,
+  "fim": 3.78
+ },
+ {
+  "palavra": "con",
+  "ini": 3.78,
+  "fim": 4.04
+ },
+ {
+  "palavra": "cada",
+  "ini": 4.04,
+  "fim": 4.46
+ },
+ {
+  "palavra": "venta",
+  "ini": 4.46,
+  "fim": 4.88
+ },
+ {
+  "palavra": "sin",
+  "ini": 4.88,
+  "fim": 5.06
+ },
+ {
+  "palavra": "darte",
+  "ini": 5.06,
+  "fim": 5.44
+ },
+ {
+  "palavra": "cuenta.",
+  "ini": 5.44,
+  "fim": 5.68
+ },
+ {
+  "palavra": "Uno",
+  "ini": 6.02,
+  "fim": 6.18
+ },
+ {
+  "palavra": "de",
+  "ini": 6.18,
+  "fim": 6.32
+ },
+ {
+  "palavra": "los",
+  "ini": 6.32,
+  "fim": 6.44
+ },
+ {
+  "palavra": "errores",
+  "ini": 6.44,
+  "fim": 6.86
+ },
+ {
+  "palavra": "más",
+  "ini": 6.86,
+  "fim": 7.16
+ },
+ {
+  "palavra": "comunes",
+  "ini": 7.16,
+  "fim": 7.68
+ },
+ {
+  "palavra": "de",
+  "ini": 7.68,
+  "fim": 7.78
+ },
+ {
+  "palavra": "los",
+  "ini": 7.78,
+  "fim": 7.88
+ },
+ {
+  "palavra": "emprendedores",
+  "ini": 7.88,
+  "fim": 8.62
+ },
+ {
+  "palavra": "es",
+  "ini": 8.62,
+  "fim": 9.0
+ },
+ {
+  "palavra": "fijar",
+  "ini": 9.0,
+  "fim": 9.34
+ },
+ {
+  "palavra": "sus",
+  "ini": 9.34,
+  "fim": 9.52
+ },
+ {
+  "palavra": "precios",
+  "ini": 9.52,
+  "fim": 9.9
+ },
+ {
+  "palavra": "copiando",
+  "ini": 9.9,
+  "fim": 10.44
+ },
+ {
+  "palavra": "a",
+  "ini": 10.44,
+  "fim": 10.54
+ },
+ {
+  "palavra": "la",
+  "ini": 10.54,
+  "fim": 10.6
+ },
+ {
+  "palavra": "competencia",
+  "ini": 10.6,
+  "fim": 11.32
+ },
+ {
+  "palavra": "o",
+  "ini": 11.32,
+  "fim": 11.66
+ },
+ {
+  "palavra": "simplemente",
+  "ini": 11.66,
+  "fim": 12.04
+ },
+ {
+  "palavra": "adivinando",
+  "ini": 12.04,
+  "fim": 12.82
+ },
+ {
+  "palavra": "cuánto",
+  "ini": 12.82,
+  "fim": 13.28
+ },
+ {
+  "palavra": "cobrar.",
+  "ini": 13.28,
+  "fim": 13.64
+ },
+ {
+  "palavra": "El",
+  "ini": 13.82,
+  "fim": 13.94
+ },
+ {
+  "palavra": "problema",
+  "ini": 13.94,
+  "fim": 14.3
+ },
+ {
+  "palavra": "es",
+  "ini": 14.3,
+  "fim": 14.74
+ },
+ {
+  "palavra": "que",
+  "ini": 14.74,
+  "fim": 14.86
+ },
+ {
+  "palavra": "vender",
+  "ini": 14.86,
+  "fim": 15.1
+ },
+ {
+  "palavra": "mucho",
+  "ini": 15.1,
+  "fim": 15.62
+ },
+ {
+  "palavra": "no",
+  "ini": 15.62,
+  "fim": 15.98
+ },
+ {
+  "palavra": "significa",
+  "ini": 15.98,
+  "fim": 16.54
+ },
+ {
+  "palavra": "ganar",
+  "ini": 16.54,
+  "fim": 16.92
+ },
+ {
+  "palavra": "dinero.",
+  "ini": 16.92,
+  "fim": 17.2
+ },
+ {
+  "palavra": "Por",
+  "ini": 17.5,
+  "fim": 17.62
+ },
+ {
+  "palavra": "eso",
+  "ini": 17.62,
+  "fim": 17.82
+ },
+ {
+  "palavra": "existe",
+  "ini": 17.82,
+  "fim": 18.24
+ },
+ {
+  "palavra": "precio",
+  "ini": 18.24,
+  "fim": 18.72
+ },
+ {
+  "palavra": "rentable,",
+  "ini": 18.72,
+  "fim": 19.38
+ },
+ {
+  "palavra": "una",
+  "ini": 19.54,
+  "fim": 19.68
+ },
+ {
+  "palavra": "aplicación",
+  "ini": 19.68,
+  "fim": 20.2
+ },
+ {
+  "palavra": "diseñada",
+  "ini": 20.2,
+  "fim": 20.78
+ },
+ {
+  "palavra": "para",
+  "ini": 20.78,
+  "fim": 21.04
+ },
+ {
+  "palavra": "ayudarte",
+  "ini": 21.04,
+  "fim": 21.54
+ },
+ {
+  "palavra": "a",
+  "ini": 21.54,
+  "fim": 21.62
+ },
+ {
+  "palavra": "definir",
+  "ini": 21.62,
+  "fim": 22.04
+ },
+ {
+  "palavra": "precios",
+  "ini": 22.04,
+  "fim": 22.4
+ },
+ {
+  "palavra": "de",
+  "ini": 22.4,
+  "fim": 22.56
+ },
+ {
+  "palavra": "venta",
+  "ini": 22.56,
+  "fim": 22.98
+ },
+ {
+  "palavra": "teniendo",
+  "ini": 22.98,
+  "fim": 23.38
+ },
+ {
+  "palavra": "en",
+  "ini": 23.38,
+  "fim": 23.5
+ },
+ {
+  "palavra": "cuenta",
+  "ini": 23.5,
+  "fim": 23.78
+ },
+ {
+  "palavra": "tus",
+  "ini": 23.78,
+  "fim": 24.04
+ },
+ {
+  "palavra": "costos",
+  "ini": 24.04,
+  "fim": 24.68
+ },
+ {
+  "palavra": "y",
+  "ini": 24.68,
+  "fim": 24.84
+ },
+ {
+  "palavra": "el",
+  "ini": 24.84,
+  "fim": 24.98
+ },
+ {
+  "palavra": "margen",
+  "ini": 24.98,
+  "fim": 25.32
+ },
+ {
+  "palavra": "de",
+  "ini": 25.32,
+  "fim": 25.44
+ },
+ {
+  "palavra": "ganancia",
+  "ini": 25.44,
+  "fim": 25.86
+ },
+ {
+  "palavra": "que",
+  "ini": 25.86,
+  "fim": 26.0
+ },
+ {
+  "palavra": "deseas",
+  "ini": 26.0,
+  "fim": 26.44
+ },
+ {
+  "palavra": "obtener,",
+  "ini": 26.44,
+  "fim": 27.02
+ },
+ {
+  "palavra": "sin",
+  "ini": 27.12,
+  "fim": 27.28
+ },
+ {
+  "palavra": "complicarte",
+  "ini": 27.28,
+  "fim": 27.9
+ },
+ {
+  "palavra": "con",
+  "ini": 27.9,
+  "fim": 28.08
+ },
+ {
+  "palavra": "fórmulas",
+  "ini": 28.08,
+  "fim": 28.5
+ },
+ {
+  "palavra": "difíciles",
+  "ini": 28.5,
+  "fim": 29.32
+ },
+ {
+  "palavra": "ni",
+  "ini": 29.32,
+  "fim": 29.42
+ },
+ {
+  "palavra": "perder",
+  "ini": 29.42,
+  "fim": 29.68
+ },
+ {
+  "palavra": "tiempo",
+  "ini": 29.68,
+  "fim": 30.14
+ },
+ {
+  "palavra": "haciendo",
+  "ini": 30.14,
+  "fim": 30.44
+ },
+ {
+  "palavra": "cálculos",
+  "ini": 30.44,
+  "fim": 30.98
+ },
+ {
+  "palavra": "interminables.",
+  "ini": 30.98,
+  "fim": 31.74
+ },
+ {
+  "palavra": "Porque",
+  "ini": 32.04,
+  "fim": 32.2
+ },
+ {
+  "palavra": "el",
+  "ini": 32.2,
+  "fim": 32.32
+ },
+ {
+  "palavra": "objetivo",
+  "ini": 32.32,
+  "fim": 32.66
+ },
+ {
+  "palavra": "de",
+  "ini": 32.66,
+  "fim": 32.96
+ },
+ {
+  "palavra": "tener",
+  "ini": 32.96,
+  "fim": 33.18
+ },
+ {
+  "palavra": "un",
+  "ini": 33.18,
+  "fim": 33.36
+ },
+ {
+  "palavra": "negocio",
+  "ini": 33.36,
+  "fim": 33.84
+ },
+ {
+  "palavra": "no",
+  "ini": 33.84,
+  "fim": 34.12
+ },
+ {
+  "palavra": "es",
+  "ini": 34.12,
+  "fim": 34.3
+ },
+ {
+  "palavra": "solamente",
+  "ini": 34.3,
+  "fim": 34.58
+ },
+ {
+  "palavra": "vender,",
+  "ini": 34.58,
+  "fim": 35.16
+ },
+ {
+  "palavra": "sino",
+  "ini": 35.5,
+  "fim": 35.66
+ },
+ {
+  "palavra": "ganar",
+  "ini": 35.66,
+  "fim": 36.22
+ },
+ {
+  "palavra": "dinero",
+  "ini": 36.22,
+  "fim": 36.52
+ },
+ {
+  "palavra": "con",
+  "ini": 36.52,
+  "fim": 36.86
+ },
+ {
+  "palavra": "cada",
+  "ini": 36.86,
+  "fim": 37.2
+ },
+ {
+  "palavra": "venta.",
+  "ini": 37.2,
+  "fim": 37.74
+ },
+ {
+  "palavra": "Haz",
+  "ini": 37.82,
+  "fim": 37.98
+ },
+ {
+  "palavra": "clic",
+  "ini": 37.98,
+  "fim": 38.22
+ },
+ {
+  "palavra": "en",
+  "ini": 38.22,
+  "fim": 38.42
+ },
+ {
+  "palavra": "el",
+  "ini": 38.42,
+  "fim": 38.5
+ },
+ {
+  "palavra": "botón",
+  "ini": 38.5,
+  "fim": 38.82
+ },
+ {
+  "palavra": "de",
+  "ini": 38.82,
+  "fim": 38.92
+ },
+ {
+  "palavra": "abajo,",
+  "ini": 38.92,
+  "fim": 39.22
+ },
+ {
+  "palavra": "accede",
+  "ini": 39.48,
+  "fim": 39.88
+ },
+ {
+  "palavra": "a",
+  "ini": 39.88,
+  "fim": 40.04
+ },
+ {
+  "palavra": "precio",
+  "ini": 40.04,
+  "fim": 40.3
+ },
+ {
+  "palavra": "rentable",
+  "ini": 40.3,
+  "fim": 40.98
+ },
+ {
+  "palavra": "y",
+  "ini": 40.98,
+  "fim": 41.28
+ },
+ {
+  "palavra": "deja",
+  "ini": 41.28,
+  "fim": 41.58
+ },
+ {
+  "palavra": "de",
+  "ini": 41.58,
+  "fim": 41.74
+ },
+ {
+  "palavra": "adivinar",
+  "ini": 41.74,
+  "fim": 42.14
+ },
+ {
+  "palavra": "cuánto",
+  "ini": 42.14,
+  "fim": 42.68
+ },
+ {
+  "palavra": "cobrar",
+  "ini": 42.68,
+  "fim": 43.0
+ },
+ {
+  "palavra": "por",
+  "ini": 43.0,
+  "fim": 43.16
+ },
+ {
+  "palavra": "tus",
+  "ini": 43.16,
+  "fim": 43.32
+ },
+ {
+  "palavra": "productos.",
+  "ini": 43.32,
+  "fim": 43.8
+ },
+ {
+  "palavra": "Empieza",
+  "ini": 44.12,
+  "fim": 44.66
+ },
+ {
+  "palavra": "a",
+  "ini": 44.66,
+  "fim": 44.8
+ },
+ {
+  "palavra": "vender",
+  "ini": 44.8,
+  "fim": 45.04
+ },
+ {
+  "palavra": "con",
+  "ini": 45.04,
+  "fim": 45.34
+ },
+ {
+  "palavra": "estrategia.",
+  "ini": 45.34,
+  "fim": 46.12
+ }
+]
