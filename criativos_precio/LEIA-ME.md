@@ -183,3 +183,53 @@ python3 scripts/audio_synth.py 55 v3
 python3 scripts/montagem.py v3 --ate 15   # prévia
 python3 scripts/montagem.py v3            # vídeo final
 ```
+
+
+---
+
+# v4: formato dividido (demonstração + UGC), mesma fala da v3
+
+**Vídeo final:** `video/v4/criativo_precio_rentable_v4.mp4` (1080×1920, 30 fps, H.264, 52,98 s)
+**Prévia aprovada:** `video/v4/previa_15s_precio_rentable_v4.mp4`
+
+- Layout: cabeçalho com a frase (y≈128); painel de demonstração 1000×760 (y 252–1012); legenda na divisão (y≈1081); painel da apresentadora 1000×730 (y 1150–1880), UGC o tempo todo com sincronia labial (`gravacoes/ugc3_cortado.mp4`, recorte `ugc_cy` 0.36)
+- Fundo vinho escuro com brilho suave e grão; painéis com cantos arredondados, sombra e contorno; entrada suave dos painéis; fusão curta + leve zoom em cada troca da demonstração
+- Card final no painel de cima: mockup, selo **SOLO / US$12,90 / pago único** e botão **QUIERO MI ACCESO** (sem cobrir o rosto)
+- Áudio = v3 (mix -16,0 LUFS, pico -3,9 dBFS)
+- Script: `scripts/montagem_split.py` (reaproveita legenda, selo, botão e mixagem de `montagem.py`)
+
+## Demonstração (painel de cima), em ordem
+| Início | Trecho da fala | O que aparece |
+|---|---|---|
+| 0.00 s | Si compras un producto por 10 y lo vendes por 20, eso no significa que estés ganando 10, | gráfico animado próprio: COMPRAS $10 → VENDES $20 → ¿GANAS $10? NO + costos que no ves |
+| 5.80 s | y este error puede destruir | TikTok @thevelvetbudget (7255010765965479210), ss 9.0 |
+| 7.62 s | la rentabilidad de un negocio. | TikTok @thevelvetbudget (7531041790879649054), ss 26.0 |
+| 9.40 s | Uno de los errores más comunes de los | TikTok @thebudgetmom (7203455767817571627), ss 30.0 |
+| 11.34 s | emprendedores es | TikTok @thevelvetbudget (7325549675342236971), ss 40.0 |
+| 12.56 s | fijar sus precios copiando | TikTok @thevelvetbudget (7255010765965479210), ss 22.0 |
+| 14.24 s | a la competencia | TikTok @thebudgetmom (7203455767817571627), ss 26.0 |
+| 15.18 s | o simplemente | TikTok @epargnorama (7476906238056369430), ss 10.0 |
+| 15.96 s | adivinando | TikTok @thevelvetbudget (7531041790879649054), ss 20.0 |
+| 16.84 s | cuánto cobrar. | TikTok @thevelvetbudget (7255010765965479210), ss 30.0 |
+| 17.92 s | El problema es que vender mucho | TikTok @thevelvetbudget (7255010765965479210), ss 12.0 |
+| 19.80 s | no significa | TikTok @thevelvetbudget (7531041790879649054), ss 35.0 |
+| 20.80 s | ganar dinero. | TikTok @epargnorama (7476906238056369430), ss 60.0 |
+| 21.70 s | Por eso existe Precio Rentable, | `gravacoes/app_notebook.mp4` (gravação sua / mockup próprio), ss 0.5 |
+| 23.84 s | una aplicación diseñada para ayudarte a | `gravacoes/app_celular_mao.mp4` (gravação sua / mockup próprio), ss 3.0 |
+| 26.06 s | definir precios de venta | `gravacoes/app_rolagem_tela.mp4` (gravação sua / mockup próprio), ss 0.0 |
+| 27.52 s | teniendo en cuenta tus costos | `gravacoes/app_celular_mao.mp4` (gravação sua / mockup próprio), ss 6.0 |
+| 29.36 s | y el margen de ganancia | `gravacoes/app_rolagem_tela.mp4` (gravação sua / mockup próprio), ss 4.0 |
+| 30.64 s | que deseas obtener. | `gravacoes/app_celular_mao.mp4` (gravação sua / mockup próprio), ss 9.0 |
+| 31.92 s | Sin complicarte con fórmulas difíciles | TikTok @thevelvetbudget (7325549675342236971), ss 60.0 |
+| 34.16 s | ni perder tiempo | TikTok @thevelvetbudget (7255010765965479210), ss 33.0 |
+| 35.10 s | haciendo cálculos interminables, | TikTok @thevelvetbudget (7531041790879649054), ss 22.0 |
+| 37.02 s | porque el objetivo de tener un negocio no es solamente vender, | TikTok @thebudgetmom (7203455767817571627), ss 50.0 |
+| 40.56 s | sino ganar dinero con cada venta. | `gravacoes/mockup_hero.mp4` (gravação sua / mockup próprio), ss 0.0 |
+| 42.86 s | Haz clic en el botón de abajo, accede a Precio Rentable y deja de adivinar cuánto cobrar por tus productos. Empieza a vender con estrategia. | card final (mockup + selo + botão) no painel de cima |
+
+## Como regerar a v4
+```
+python3 scripts/montagem_split.py v4 --quadros 0.4,4.2,5.6,20,44   # prancha de teste
+python3 scripts/montagem_split.py v4 --ate 15                       # prévia
+python3 scripts/montagem_split.py v4                                # vídeo final
+```
