@@ -1,0 +1,197 @@
+{
+ "preco": "US$12,90",
+ "selo_linha1": "SOLO",
+ "selo_linha3": "pago único",
+ "frase_topo": [
+  "¿CUÁNTO COBRAR POR TUS PRODUCTOS?",
+  "DESCÚBRELO EN 1 MINUTO"
+ ],
+ "botao": "QUIERO MI ACCESO",
+ "cor_caixa": [
+  128,
+  24,
+  98
+ ],
+ "cauda_s": 1.5,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Antes",
+   "arquivo": "gravacoes/ugc_cortado.mp4",
+   "ugc": true,
+   "desce": 330,
+   "trecho": "Antes de ponerle precio a tu próximo producto,"
+  },
+  {
+   "palavra_idx": 8,
+   "palavra": "tienes",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 0.0,
+   "trecho": "tienes que conocer esta aplicación."
+  },
+  {
+   "palavra_idx": 13,
+   "palavra": "Puede",
+   "arquivo": "gravacoes/ugc_cortado.mp4",
+   "ugc": true,
+   "desce": 330,
+   "trecho": "Puede cambiar por completo tu forma de vender."
+  },
+  {
+   "palavra_idx": 21,
+   "palavra": "Uno",
+   "arquivo": "clips_tiktok/v2/t2_thevelvetbudget_7325549675342236971.mp4",
+   "ss": 40.0,
+   "trecho": "Uno de los errores más comunes de los"
+  },
+  {
+   "palavra_idx": 29,
+   "palavra": "emprendedores",
+   "arquivo": "clips_tiktok/v2/t3_thebudgetmom_7203455767817571627.mp4",
+   "ss": 4.0,
+   "trecho": "emprendedores es"
+  },
+  {
+   "palavra_idx": 31,
+   "palavra": "fijar",
+   "arquivo": "clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4",
+   "ss": 19.0,
+   "trecho": "fijar sus precios copiando"
+  },
+  {
+   "palavra_idx": 35,
+   "palavra": "a",
+   "arquivo": "clips_tiktok/v2/t4_epargnorama_7476906238056369430.mp4",
+   "ss": 10.0,
+   "trecho": "a la competencia"
+  },
+  {
+   "palavra_idx": 38,
+   "palavra": "o",
+   "arquivo": "clips_tiktok/v2/t5_thevelvetbudget_7531041790879649054.mp4",
+   "ss": 22.0,
+   "trecho": "o simplemente"
+  },
+  {
+   "palavra_idx": 40,
+   "palavra": "adivinando",
+   "arquivo": "clips_tiktok/v2/t3_thebudgetmom_7203455767817571627.mp4",
+   "ss": 26.0,
+   "trecho": "adivinando"
+  },
+  {
+   "palavra_idx": 41,
+   "palavra": "cuánto",
+   "arquivo": "clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4",
+   "ss": 28.0,
+   "trecho": "cuánto cobrar."
+  },
+  {
+   "palavra_idx": 43,
+   "palavra": "El",
+   "arquivo": "gravacoes/ugc_cortado.mp4",
+   "ugc": true,
+   "desce": 330,
+   "trecho": "El problema es que vender mucho"
+  },
+  {
+   "palavra_idx": 49,
+   "palavra": "no",
+   "arquivo": "clips_tiktok/v2/t4_epargnorama_7476906238056369430.mp4",
+   "ss": 60.0,
+   "trecho": "no significa"
+  },
+  {
+   "palavra_idx": 51,
+   "palavra": "ganar",
+   "arquivo": "clips_tiktok/v2/t5_thevelvetbudget_7531041790879649054.mp4",
+   "ss": 31.0,
+   "trecho": "ganar dinero."
+  },
+  {
+   "palavra_idx": 53,
+   "palavra": "Por",
+   "arquivo": "gravacoes/app_notebook.mp4",
+   "ss": 0.5,
+   "trecho": "Por eso existe Precio Rentable,"
+  },
+  {
+   "palavra_idx": 58,
+   "palavra": "una",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 3.0,
+   "trecho": "una aplicación diseñada para ayudarte a"
+  },
+  {
+   "palavra_idx": 64,
+   "palavra": "definir",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 0.0,
+   "trecho": "definir precios de venta"
+  },
+  {
+   "palavra_idx": 68,
+   "palavra": "teniendo",
+   "arquivo": "gravacoes/app_celular_mao.mp4",
+   "ss": 6.0,
+   "trecho": "teniendo en cuenta tus costos"
+  },
+  {
+   "palavra_idx": 73,
+   "palavra": "y",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 4.0,
+   "trecho": "y el margen de ganancia"
+  },
+  {
+   "palavra_idx": 78,
+   "palavra": "que",
+   "arquivo": "gravacoes/ugc_cortado.mp4",
+   "ugc": true,
+   "desce": 330,
+   "trecho": "que deseas obtener,"
+  },
+  {
+   "palavra_idx": 81,
+   "palavra": "sin",
+   "arquivo": "clips_tiktok/v2/t2_thevelvetbudget_7325549675342236971.mp4",
+   "ss": 60.0,
+   "trecho": "sin complicarte con fórmulas difíciles"
+  },
+  {
+   "palavra_idx": 86,
+   "palavra": "ni",
+   "arquivo": "clips_tiktok/v2/t1_thevelvetbudget_7255010765965479210.mp4",
+   "ss": 33.0,
+   "trecho": "ni perder tiempo"
+  },
+  {
+   "palavra_idx": 89,
+   "palavra": "haciendo",
+   "arquivo": "gravacoes/app_rolagem_tela.mp4",
+   "ss": 12.0,
+   "trecho": "haciendo cálculos interminables."
+  },
+  {
+   "palavra_idx": 92,
+   "palavra": "Porque",
+   "arquivo": "gravacoes/ugc_cortado.mp4",
+   "ugc": true,
+   "desce": 330,
+   "trecho": "Porque el objetivo de tener un negocio no es solamente vender,"
+  },
+  {
+   "palavra_idx": 103,
+   "palavra": "sino",
+   "arquivo": "gravacoes/mockup_hero.mp4",
+   "ss": 0.0,
+   "trecho": "sino ganar dinero con cada venta."
+  },
+  {
+   "palavra_idx": 109,
+   "palavra": "Haz",
+   "card": true,
+   "trecho": "Haz clic en el botón de abajo, accede a Precio Rentable y deja de adivinar cuánto cobrar por tus productos. Empieza a vender con estrategia."
+  }
+ ]
+}

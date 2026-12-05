@@ -3,7 +3,7 @@ Saída: criativos/video/v1/musica.wav, whoosh.wav, chaching.wav
 """
 import os, sys, numpy as np, soundfile as sf
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'video', 'v1'); SR = 44100
+OUT = os.path.join(ROOT, 'video', sys.argv[2] if len(sys.argv) > 2 else 'v1'); SR = 44100
 rng = np.random.default_rng(1)
 midi = lambda m: 440 * 2 ** ((m - 69) / 12)
 

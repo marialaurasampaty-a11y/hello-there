@@ -22,6 +22,8 @@ font = lambda n, s: ImageFont.truetype(os.path.join(FT, n), s)
 for c in CFG['cenas']:
     assert WORDS[c['palavra_idx']]['palavra'] == c['palavra'], (c, WORDS[c['palavra_idx']])
     c['t0'] = 0.0 if c['palavra_idx'] == 0 else WORDS[c['palavra_idx']]['ini']
+for c in CFG['cenas']:
+    if c.get('ugc'): c['ss'] = c['t0']   # vídeo da UGC já cortado igual à narração: mesmo tempo = sincronia labial
 for a, b in zip(CFG['cenas'], CFG['cenas'][1:]): a['t1'] = b['t0']
 CFG['cenas'][-1]['t1'] = T
 CARD_T0 = next(c['t0'] for c in CFG['cenas'] if c.get('card'))
@@ -30,8 +32,10 @@ CUTS = [c['t0'] for c in CFG['cenas'][1:]]
 def load_frames(c):
     path = os.path.join(ROOT, c['arquivo']); n = int(math.ceil((c['t1'] - c['t0']) * FPS)) + 2
     z, cy, cx = c.get('zoom', 1.0), c.get('cy', 0.5), c.get('cx', 0.5)   # zoom/recorte vertical por cena (esconder legenda/rosto do clipe)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(c['ss']), '-i', path, '-frames:v', str(n), '-vf',
-                          f'scale={int(VW * z)}:{int(VH * z)}:force_original_aspect_ratio=increase,crop={VW}:{VH}:(iw-{VW})*{cx}:(ih-{VH})*{cy},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    vf = f'scale={int(VW * z)}:{int(VH * z)}:force_original_aspect_ratio=increase,crop={VW}:{VH}:(iw-{VW})*{cx}:(ih-{VH})*{cy},fps={FPS}'
+    d = int(c.get('desce', 0))   # desce o quadro d px (rosto abaixo da frase do topo); o topo é completado com a faixa de cima desfocada
+    if d: vf += f',split[a][b];[b]crop={VW}:160:0:0,scale={VW}:{d},gblur=sigma=18[t];[a]pad={VW}:{VH + d}:0:{d}[p];[p][t]overlay=0:0,crop={VW}:{VH}:0:0'
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(c['ss']), '-i', path, '-frames:v', str(n), '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     fr = [Image.frombuffer('RGB', (VW, VH), raw[i:i + VW * VH * 3]) for i in range(0, len(raw) - VW * VH * 3 + 1, VW * VH * 3)]
     assert fr, path; return fr
 
