@@ -233,3 +233,24 @@ python3 scripts/montagem_split.py v4 --quadros 0.4,4.2,5.6,20,44   # prancha de 
 python3 scripts/montagem_split.py v4 --ate 15                       # prévia
 python3 scripts/montagem_split.py v4                                # vídeo final
 ```
+
+## v5 — formato em camadas (mesma UGC, fala e clipes da v3/v4)
+
+Arquivo final: `video/v5/criativo_precio_rentable_v5.mp4` (52,98 s, 1080×1920, -16 LUFS). Prévia aprovada: `video/v5/previa_15s_precio_rentable_v5.mp4`.
+
+- **Fundo:** o próprio take da UGC (`ugc3_cortado.mp4`) desfocado, tingido de vinho e com vinheta.
+- **Camada do meio:** cartão arredondado (960×1010) com o gráfico da abertura, os clipes do TikTok, as telas do app e o cartão final (mockup, selo US$12,90, botão QUIERO MI ACCESO).
+- **Frente:** a UGC recortada com RobustVideoMatting, menor, no canto inferior esquerdo. Em "Por eso existe…" (palavra 60, ~21,7 s) ela troca para o canto direito, espelhada.
+- **Textos:** frase do topo igual à v3/v4; legenda logo abaixo dela (y≈336).
+- Cenas e clipes: os mesmos de `video/v4/cenas.json` (ver seção v4).
+
+Regerar:
+```bash
+cd criativos_precio
+# 1) recorte (uma vez; ~4 min em CPU). Modelo: rvm_mobilenetv3_fp32.onnx (github.com/PeterL1n/RobustVideoMatting/releases)
+python3 scripts/recortar_ugc.py gravacoes/ugc3_cortado.mp4 gravacoes/ugc3 /caminho/rvm_mobilenetv3_fp32.onnx
+# 2) montagem
+python3 scripts/montagem_camadas.py v5 --quadros 0.2,4.5,22.5,44   # prancha de teste
+python3 scripts/montagem_camadas.py v5 --ate 15                    # prévia
+python3 scripts/montagem_camadas.py v5                             # vídeo final
+```
