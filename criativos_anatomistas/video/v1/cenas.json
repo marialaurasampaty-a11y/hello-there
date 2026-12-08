@@ -1,0 +1,139 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "ANTES DE DAR O CELULAR",
+   "OLHA ISSO!"
+  ],
+  "ate_s": 4.78
+ },
+ "frase_topo": [
+  "ANATOMIA PARA CRIANÇAS",
+  "45 ATIVIDADES POR R$27"
+ ],
+ "cor_caixa": [
+  124,
+  72,
+  214
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$27",
+ "selo_linha3": "pagamento único",
+ "botao": "SAIBA MAIS",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Antes",
+   "arquivo": "clips_tiktok/t3_colour_time_7483098998165736726.mp4",
+   "ss": 2.0
+  },
+  {
+   "palavra_idx": 13,
+   "palavra": "olha",
+   "arquivo": "clips_tiktok/t1_artsmartt_7401116881349774598.mp4",
+   "ss": 2.0,
+   "zoom": 1.25,
+   "cy": 0.92
+  },
+  {
+   "palavra_idx": 21,
+   "palavra": "Esse",
+   "arquivo": "gravacoes/g_capa.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 26,
+   "palavra": "uma",
+   "arquivo": "gravacoes/g_grade.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 33,
+   "palavra": "para",
+   "arquivo": "clips_tiktok/t2_artsmartt_7403269171632557318.mp4",
+   "ss": 10.0,
+   "zoom": 1.25,
+   "cy": 0.92
+  },
+  {
+   "palavra_idx": 40,
+   "palavra": "aprenderem",
+   "arquivo": "gravacoes/g_folha_orgaos.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 46,
+   "palavra": "Seu",
+   "arquivo": "clips_tiktok/t5_artsmartt_7392139053241552134.mp4",
+   "ss": 3.0,
+   "zoom": 1.25,
+   "cy": 0.92
+  },
+  {
+   "palavra_idx": 49,
+   "palavra": "pintar,",
+   "arquivo": "gravacoes/g_folha_coracao_colorir.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 50,
+   "palavra": "desenhar,",
+   "arquivo": "gravacoes/g_folha_desenhar.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 51,
+   "palavra": "completar",
+   "arquivo": "gravacoes/g_folha_completar.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 53,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_folha_pulmoes.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 60,
+   "palavra": "órgãos",
+   "arquivo": "gravacoes/g_folha_digestorio.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 64,
+   "palavra": "Você",
+   "arquivo": "clips_tiktok/t4_meganmilesart_7301780449871990062.mp4",
+   "ss": 8.0
+  },
+  {
+   "palavra_idx": 71,
+   "palavra": "ou",
+   "arquivo": "gravacoes/g_plataforma.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 87,
+   "palavra": "E",
+   "arquivo": "clips_tiktok/t3_colour_time_7483098998165736726.mp4",
+   "ss": 30.0
+  },
+  {
+   "palavra_idx": 92,
+   "palavra": "80",
+   "arquivo": "gravacoes/g_flashcards.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 96,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_colecao.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 106,
+   "palavra": "Tudo",
+   "card": true
+  }
+ ]
+}
