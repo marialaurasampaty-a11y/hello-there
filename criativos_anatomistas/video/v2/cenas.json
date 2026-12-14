@@ -1,0 +1,126 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "ANTES DE DAR O CELULAR",
+   "OLHA ISSO!"
+  ],
+  "ate_s": 4.78
+ },
+ "frase_topo": [
+  "ANATOMIA PARA CRIANÇAS",
+  "45 ATIVIDADES POR R$27"
+ ],
+ "cor_caixa": [
+  124,
+  72,
+  214
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$27",
+ "selo_linha3": "pagamento único",
+ "botao": "SAIBA MAIS",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Antes",
+   "arquivo": "clips_tiktok/t1_atividade.criativ_7378584654326107398.mp4",
+   "ss": 3.0
+  },
+  {
+   "palavra_idx": 13,
+   "palavra": "olha",
+   "arquivo": "clips_tiktok/t5_lorenavalitutti_7351049113384832289.mp4",
+   "ss": 40.0,
+   "zoom": 1.16
+  },
+  {
+   "palavra_idx": 21,
+   "palavra": "Esse",
+   "arquivo": "gravacoes/g_capa.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 26,
+   "palavra": "uma",
+   "arquivo": "gravacoes/g_grade.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 33,
+   "palavra": "para",
+   "arquivo": "clips_tiktok/t1_atividade.criativ_7378584654326107398.mp4",
+   "ss": 30.0
+  },
+  {
+   "palavra_idx": 40,
+   "palavra": "aprenderem",
+   "arquivo": "clips_tiktok/t3_anatomy.with.me_7612449405584690446.mp4",
+   "ss": 10.0
+  },
+  {
+   "palavra_idx": 46,
+   "palavra": "Seu",
+   "arquivo": "clips_tiktok/t2_anatomy.with.me_7715135496850001166.mp4",
+   "ss": 20.0
+  },
+  {
+   "palavra_idx": 50,
+   "palavra": "desenhar,",
+   "arquivo": "clips_tiktok/t6_habibdrawingschool_7664253547487333640.mp4",
+   "ss": 9.0,
+   "zoom": 1.3
+  },
+  {
+   "palavra_idx": 51,
+   "palavra": "completar",
+   "arquivo": "gravacoes/g_folha_completar.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 53,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_colorindo_coracao.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 64,
+   "palavra": "Você",
+   "arquivo": "clips_tiktok/t4_anatomy.with.me_7719249999288356109.mp4",
+   "ss": 12.0,
+   "zoom": 1.12,
+   "cy": 0.1
+  },
+  {
+   "palavra_idx": 71,
+   "palavra": "ou",
+   "arquivo": "gravacoes/g_plataforma.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 87,
+   "palavra": "E",
+   "arquivo": "clips_tiktok/t5_lorenavalitutti_7351049113384832289.mp4",
+   "ss": 75.0,
+   "zoom": 1.16
+  },
+  {
+   "palavra_idx": 92,
+   "palavra": "80",
+   "arquivo": "gravacoes/g_flashcards.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 96,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_colecao.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 106,
+   "palavra": "Tudo",
+   "card": true
+  }
+ ]
+}

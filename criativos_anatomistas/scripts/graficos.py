@@ -125,7 +125,52 @@ def plataforma(t):
                 dd.rectangle((px - s, py - s / 2, px + s, py + s / 2), fill=c + (int(255 * (1 - v / 0.9)),))
     return im
 
+# folha "Vamos colorir: coração" sendo pintada de verdade, com lápis de cor vermelho percorrendo o desenho
+def colorindo_coracao():
+    src = Image.open(os.path.join(PG, 'livro-15.jpg')).convert('RGB'); W, H = src.size
+    m = np.array(Image.open(os.path.join(ROOT, 'mockups', 'coracao_mascara.png'))) > 127
+    yy, xx = np.mgrid[0:H, 0:W]; rng = np.random.default_rng(4)
+    col = np.zeros((H, W, 3), np.float32); col[:] = (226, 58, 70)
+    azul = (xx < 245) & (yy < 520); col[azul] = (74, 118, 222)                       # veia cava em azul, resto vermelho
+    col *= (0.86 + 0.14 * rng.random((H, W)))[..., None]                                   # textura de lápis de cor
+    tinta = Image.fromarray(col.clip(0, 255).astype(np.uint8))
+    # caminho do lápis: zigue-zague em diagonal cobrindo o coração
+    x0, x1, y0, y1 = 110, 560, 290, 780; pts = []; rows = 16
+    for r in range(rows + 1):
+        y = y0 + (y1 - y0) * r / rows; a, b = (x0, x1) if r % 2 == 0 else (x1, x0); pts += [(a, y - 28), (b, y + 28)]
+    seg = [math.dist(p, q) for p, q in zip(pts, pts[1:])]; L = sum(seg)
+    def ponto(d):
+        for (p, q), s in zip(zip(pts, pts[1:]), seg):
+            if d <= s: k = d / s; return (p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k)
+            d -= s
+        return pts[-1]
+    lapis = Image.new('RGBA', (60, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(lapis)
+    d.rectangle((6, 90, 54, 420), fill=(214, 40, 52)); d.rectangle((6, 90, 22, 420), fill=(240, 80, 88))
+    d.polygon([(6, 90), (54, 90), (30, 8)], fill=(238, 200, 150)); d.polygon([(22, 40), (38, 40), (30, 8)], fill=(200, 30, 45))
+    lapis = lapis.rotate(-35, resample=Image.BICUBIC, expand=True)
+    T0, T1 = 0.35, 2.9
+    def f(t):
+        im = BG.copy(); u = ease_out(t / 0.45); prog = min(1, max(0, (t - T0) / (T1 - T0)))
+        rev = Image.new('L', (W, H), 0); dr = ImageDraw.Draw(rev); dd = prog * L; acc = 0; cur = pts[0]
+        for (p, q), s in zip(zip(pts, pts[1:]), seg):
+            if acc >= dd: break
+            e = q if acc + s <= dd else ponto(dd); dr.line([p, e], fill=255, width=92, joint='curve'); cur = e; acc += s
+        if prog >= 1: rev = Image.new('L', (W, H), 255)
+        alpha = Image.fromarray((np.array(rev) * m).astype(np.uint8))
+        pg = src.copy(); pg.paste(Image.composite(Image.fromarray(np.minimum(np.array(tinta), np.array(src))), pg, alpha))
+        P = pg.convert('RGBA'); s = 760 / W; P = P.resize((760, int(H * s)), Image.LANCZOS)
+        mk = Image.new('L', P.size, 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, P.width - 1, P.height - 1), 22, fill=255); P.putalpha(mk)
+        ImageDraw.Draw(P).rounded_rectangle((0, 0, P.width - 1, P.height - 1), 22, outline=(255, 255, 255, 255), width=8)
+        cy = lerp(1500, 1000, u); place(im, P, 540, cy, rot=lerp(-9, -1.2, u))
+        if 0 < prog < 1:   # lápis sobre o ponto atual (coordenadas da folha -> tela)
+            px, py = cur; sx = 540 + (px - W / 2) * s; sy = cy + (py - H / 2) * s
+            im.alpha_composite(lapis, (int(sx - 18), int(sy - 6)))
+        if prog >= 1: sparkle(im, t, [(250, 640), (720, 620), (300, 1200)], seed=2)
+        return im
+    return f
+
 CENAS = {
+    'colorindo_coracao': colorindo_coracao(),
     'capa': capa, 'grade': grade, 'plataforma': plataforma,
     'folha_orgaos': folha('livro-07', -3), 'folha_coracao_colorir': folha('livro-15', 3), 'folha_desenhar': folha('livro-31', -3),
     'folha_completar': folha('livro-41', 3), 'folha_pulmoes': folha('bonus2-25', -3), 'folha_digestorio': folha('bonus2-07', 3),
