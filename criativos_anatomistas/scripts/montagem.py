@@ -98,7 +98,7 @@ def caption_at(t):
 
 # ---------------- card final
 CARD_BG = light_bg(5)
-HERO = Image.open(os.path.join(MK, 'mockup_hero.png')).convert('RGBA')
+HERO = Image.open(os.path.join(MK, CFG.get('hero', 'mockup_hero.png'))).convert('RGBA')
 def seal(r=165):
     S = 2; n = r * 2 * S + 40 * S; im = Image.new('RGBA', (n, n), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = n / 2; R = r * S
     for k in range(28):
