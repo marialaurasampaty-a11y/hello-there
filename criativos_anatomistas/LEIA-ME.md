@@ -2,6 +2,29 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v3 (aprovada) — `video/v3/criativo_pequenos_anatomistas_v3.mp4`
+1080×1920, 45,5 s, -16 LUFS. Narração "Bea" (férias escolares) em `gravacoes/narracao_bea.mp3`. Prévia aprovada: `video/v3/previa_26s_pequenos_anatomistas_v3.mp4`.
+Frase de abertura "AS FÉRIAS ESTÃO CHEGANDO / E AGORA, MÃE?", depois "DIVERSÃO NAS FÉRIAS / 45 ATIVIDADES POR R$27". Cartão final na palavra 90 ("Tudo").
+
+Clipes do TikTok (`clips_tiktok/v3/`, só mãos):
+
+| # | Conteúdo | Link |
+|---|---|---|
+| a | esqueleto de mão carimbada + coração rosa | https://www.tiktok.com/@home_is_where_the_art_is/video/7281343261665447201 |
+| b | atividade de anatomia com criança | https://www.tiktok.com/@the.littles.learn/video/7275201072128462082 |
+| c | raio-x da mão | https://www.tiktok.com/@pitscoed/video/7294021290581642539 |
+| e | pulmões desenhados | https://www.tiktok.com/@habibdrawingschool/video/7590036934320229640 |
+
+Gravações da plataforma (filmadas da tela pela cliente): `gravacoes/plataforma_pc_1.mp4` e `plataforma_pc_2.mp4`. `scripts/plataforma_real.py` recorta a tela, clareia e põe em moldura de notebook/celular (`g_pc_inicio`, `g_pc_atividades`, `g_pc_pulmoes`, `g_pc_desenhar`, `g_cel_progresso`). Gravação direta de tela (Win+G / gravador do celular) deixaria mais nítido.
+Cenas das folhas: `capa_ferias`, `grade_ferias`, `colorindo_cerebro` (livro-27, `mockups/cerebro_mascara.png`), `imprimir`, `flashcards2`, `colecao2`.
+
+```bash
+python3 scripts/plataforma_real.py
+python3 scripts/graficos.py capa_ferias grade_ferias colorindo_cerebro imprimir flashcards2 colecao2
+python3 scripts/montagem.py v3 --ate 26   # prévia
+python3 scripts/montagem.py v3            # final
+```
+
 ## v2 (aprovada) — `video/v2/criativo_pequenos_anatomistas_v2.mp4`
 1080×1920, 43,7 s, -16 LUFS. Prévia aprovada: `video/v2/previa_21s_pequenos_anatomistas_v2.mp4`.
 
