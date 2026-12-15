@@ -1,0 +1,118 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "MÃE QUE TRABALHA FORA,",
+   "FAÇA ISSO 15 MIN POR DIA"
+  ],
+  "ate_s": 4.52
+ },
+ "frase_topo": [
+  "15 MINUTOS POR DIA",
+  "45 ATIVIDADES POR R$27"
+ ],
+ "cor_caixa": [
+  124,
+  72,
+  214
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$27",
+ "selo_linha3": "pagamento único",
+ "botao": "SAIBA MAIS",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Eu",
+   "arquivo": "clips_tiktok/v3/c_pitscoed_7294021290581642539.mp4",
+   "ss": 2.2
+  },
+  {
+   "palavra_idx": 16,
+   "palavra": "Antes",
+   "arquivo": "clips_tiktok/t6_habibdrawingschool_7664253547487333640.mp4",
+   "ss": 4,
+   "zoom": 1.3
+  },
+  {
+   "palavra_idx": 23,
+   "palavra": "agora",
+   "arquivo": "clips_tiktok/t4_anatomy.with.me_7719249999288356109.mp4",
+   "ss": 6,
+   "cy": 0.45,
+   "zoom": 1.4
+  },
+  {
+   "palavra_idx": 35,
+   "palavra": "Eu",
+   "arquivo": "gravacoes/g_imprimir.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 39,
+   "palavra": "dos",
+   "arquivo": "gravacoes/g_capa.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 42,
+   "palavra": "a",
+   "arquivo": "gravacoes/g_folha_orgaos.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 53,
+   "palavra": "E",
+   "arquivo": "gravacoes/g_colorindo_cerebro.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 58,
+   "palavra": "completa",
+   "arquivo": "gravacoes/g_folha_completar.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 61,
+   "palavra": "Ontem",
+   "arquivo": "gravacoes/g_pc_pulmoes.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 65,
+   "palavra": "hoje",
+   "arquivo": "gravacoes/g_colorindo_coracao.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 69,
+   "palavra": "Quando",
+   "arquivo": "gravacoes/g_cel_progresso.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 79,
+   "palavra": "e",
+   "arquivo": "clips_tiktok/t1_atividade.criativ_7378584654326107398.mp4",
+   "ss": 6
+  },
+  {
+   "palavra_idx": 88,
+   "palavra": "São",
+   "arquivo": "gravacoes/g_grade_ferias.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 91,
+   "palavra": "É",
+   "arquivo": "gravacoes/g_pc_atividades.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 99,
+   "palavra": "R$27",
+   "card": true
+  }
+ ]
+}
