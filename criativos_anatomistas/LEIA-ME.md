@@ -2,6 +2,14 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v8 — `video/v8/criativo_pequenos_anatomistas_v8.mp4`
+Mesmo visual da v4 com narração "Raquel" nova (`gravacoes/narracao_raquel5.mp3`), preço **R$9,90** e cartão com a imagem nova do kit (`"hero": "mockup_hero_v7.png"`). Sem a parte dos bônus: cenas da v4 até a palavra 87, cartão final na palavra 88 ("9 reais e 90 centavos" → legenda "R$9,90."). Legenda corrigida: "Marco"→"marca", "Padamento"→"Pagamento".
+```bash
+python3 scripts/audio_synth.py 36 v8
+python3 scripts/montagem.py v8 --ate 31   # prévia
+python3 scripts/montagem.py v8            # final
+```
+
 ## v7 — `video/v7/criativo_pequenos_anatomistas_v7.mp4`
 Mesmo visual da v3 com narração "Raquel" nova (`gravacoes/narracao_raquel4.mp3`) e preço **R$9,90**. Sem a parte dos bônus: cenas da v3 até a palavra 73, cartão final na palavra 74 ("Tudo"). Cartão com a imagem nova do kit (`mockups/mockup_hero_v7.png`, original em `mockups/kit_pequenos_anatomistas_novo.webp`), escolhida pela chave `"hero"` no `cenas.json`.
 ```bash
