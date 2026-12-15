@@ -2,6 +2,17 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v5 — `video/v5/criativo_pequenos_anatomistas_v5.mp4`
+1080×1920, 35,8 s, -16 LUFS. Narração "Raquel" (mãe que trabalha fora, 15 min por dia) em `gravacoes/narracao_raquel2.mp3`.
+Abertura "MÃE QUE TRABALHA FORA, / FAÇA ISSO 15 MIN POR DIA" sobre vídeo gerado no Google Flow (`clips_flow/flow_colorindo_juntas.mp4`, desacelerado para 0,85× em `_lento.mp4`); "eu imprimo uma folha" usa `clips_flow/flow_impressora.mp4`. Topo: "15 MINUTOS POR DIA / 45 ATIVIDADES POR R$27". Cartão final na palavra 99 ("27").
+Clipes novos do TikTok em `clips_tiktok/v5/`: rins sendo coloridos — https://www.tiktok.com/@anatomy.with.me/video/7689917007973698830. Também usa t6 (coração), t1 (corpo de papelão) e as cenas `g_*` já existentes.
+```bash
+ffmpeg -i clips_flow/flow_colorindo_juntas.mp4 -an -vf "setpts=PTS/0.85,fps=30" -c:v libx264 -crf 16 clips_flow/flow_colorindo_juntas_lento.mp4
+python3 scripts/audio_synth.py 40 v5
+python3 scripts/montagem.py v5 --ate 20   # prévia
+python3 scripts/montagem.py v5            # final
+```
+
 ## v4 — `video/v4/criativo_pequenos_anatomistas_v4.mp4`
 1080×1920, 38,5 s, -16 LUFS. Narração "Raquel" em `gravacoes/narracao_raquel.mp3`.
 Abertura "MÃE, NÃO ERRE NESSAS FÉRIAS / TIRE ELE DO CELULAR ASSIM" sobre os clipes t2 (cérebro com lápis de cor) e t3 (músculos), diferentes da v3. Reaproveita as cenas da v3 + `g_colorindo_coracao`, `g_folha_completar`, `g_colecao` (+36 páginas). Cartão final na palavra 100 ("R$27,").
