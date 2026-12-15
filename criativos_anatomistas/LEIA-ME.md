@@ -2,6 +2,14 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v6 — `video/v6/criativo_pequenos_anatomistas_v6.mp4`
+1080×1920, 39,7 s, -16 LUFS. Mesmo visual da v2 com narração "Raquel" nova (`gravacoes/narracao_raquel3.mp3`) e preço **R$9,90** (topo, selo e legenda). Áudio sem a parte dos bônus: cenas da v2 até a palavra 86, cartão final na palavra 87 ("Tudo").
+```bash
+python3 scripts/audio_synth.py 42 v6
+python3 scripts/montagem.py v6 --ate 33   # prévia
+python3 scripts/montagem.py v6            # final
+```
+
 ## v5 — `video/v5/criativo_pequenos_anatomistas_v5.mp4`
 1080×1920, 35,8 s, -16 LUFS. Narração "Raquel" (mãe que trabalha fora, 15 min por dia) em `gravacoes/narracao_raquel2.mp3`.
 Abertura "MÃE QUE TRABALHA FORA, / FAÇA ISSO 15 MIN POR DIA" sobre vídeo gerado no Google Flow (`clips_flow/flow_colorindo_juntas.mp4`, desacelerado para 0,85× em `_lento.mp4`); "eu imprimo uma folha" usa `clips_flow/flow_impressora.mp4`. Topo: "15 MINUTOS POR DIA / 45 ATIVIDADES POR R$27". Cartão final na palavra 99 ("27").
