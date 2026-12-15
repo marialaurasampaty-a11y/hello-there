@@ -2,6 +2,15 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v4 — `video/v4/criativo_pequenos_anatomistas_v4.mp4`
+1080×1920, 38,5 s, -16 LUFS. Narração "Raquel" em `gravacoes/narracao_raquel.mp3`.
+Abertura "MÃE, NÃO ERRE NESSAS FÉRIAS / TIRE ELE DO CELULAR ASSIM" sobre os clipes t2 (cérebro com lápis de cor) e t3 (músculos), diferentes da v3. Reaproveita as cenas da v3 + `g_colorindo_coracao`, `g_folha_completar`, `g_colecao` (+36 páginas). Cartão final na palavra 100 ("R$27,").
+```bash
+python3 scripts/audio_synth.py 42 v4
+python3 scripts/montagem.py v4 --ate 22   # prévia
+python3 scripts/montagem.py v4            # final
+```
+
 ## v3 (aprovada) — `video/v3/criativo_pequenos_anatomistas_v3.mp4`
 1080×1920, 45,5 s, -16 LUFS. Narração "Bea" (férias escolares) em `gravacoes/narracao_bea.mp3`. Prévia aprovada: `video/v3/previa_26s_pequenos_anatomistas_v3.mp4`.
 Frase de abertura "AS FÉRIAS ESTÃO CHEGANDO / E AGORA, MÃE?", depois "DIVERSÃO NAS FÉRIAS / 45 ATIVIDADES POR R$27". Cartão final na palavra 90 ("Tudo").
