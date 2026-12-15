@@ -1,0 +1,577 @@
+[
+ {
+  "palavra": "Antes",
+  "ini": 0.0,
+  "fim": 0.24
+ },
+ {
+  "palavra": "de",
+  "ini": 0.24,
+  "fim": 0.38
+ },
+ {
+  "palavra": "colocar",
+  "ini": 0.38,
+  "fim": 0.68
+ },
+ {
+  "palavra": "mais",
+  "ini": 0.68,
+  "fim": 1.14
+ },
+ {
+  "palavra": "um",
+  "ini": 1.14,
+  "fim": 1.28
+ },
+ {
+  "palavra": "desenho",
+  "ini": 1.28,
+  "fim": 1.64
+ },
+ {
+  "palavra": "no",
+  "ini": 1.64,
+  "fim": 1.74
+ },
+ {
+  "palavra": "celular",
+  "ini": 1.74,
+  "fim": 2.16
+ },
+ {
+  "palavra": "para",
+  "ini": 2.16,
+  "fim": 2.36
+ },
+ {
+  "palavra": "o",
+  "ini": 2.36,
+  "fim": 2.52
+ },
+ {
+  "palavra": "seu",
+  "ini": 2.52,
+  "fim": 2.52
+ },
+ {
+  "palavra": "filho",
+  "ini": 2.52,
+  "fim": 2.72
+ },
+ {
+  "palavra": "assistir,",
+  "ini": 2.72,
+  "fim": 3.14
+ },
+ {
+  "palavra": "olha",
+  "ini": 3.56,
+  "fim": 3.76
+ },
+ {
+  "palavra": "o",
+  "ini": 3.76,
+  "fim": 3.88
+ },
+ {
+  "palavra": "que",
+  "ini": 3.88,
+  "fim": 3.9
+ },
+ {
+  "palavra": "você",
+  "ini": 3.9,
+  "fim": 4.12
+ },
+ {
+  "palavra": "pode",
+  "ini": 4.12,
+  "fim": 4.28
+ },
+ {
+  "palavra": "oferecer",
+  "ini": 4.28,
+  "fim": 4.76
+ },
+ {
+  "palavra": "a",
+  "ini": 4.76,
+  "fim": 4.92
+ },
+ {
+  "palavra": "ele.",
+  "ini": 4.92,
+  "fim": 5.12
+ },
+ {
+  "palavra": "Esse",
+  "ini": 5.24,
+  "fim": 5.48
+ },
+ {
+  "palavra": "é",
+  "ini": 5.48,
+  "fim": 5.62
+ },
+ {
+  "palavra": "o",
+  "ini": 5.62,
+  "fim": 5.66
+ },
+ {
+  "palavra": "Pequenos",
+  "ini": 5.66,
+  "fim": 6.12
+ },
+ {
+  "palavra": "Anatomistas,",
+  "ini": 6.12,
+  "fim": 6.78
+ },
+ {
+  "palavra": "uma",
+  "ini": 7.18,
+  "fim": 7.34
+ },
+ {
+  "palavra": "plataforma",
+  "ini": 7.34,
+  "fim": 7.64
+ },
+ {
+  "palavra": "educativa",
+  "ini": 7.64,
+  "fim": 8.38
+ },
+ {
+  "palavra": "com",
+  "ini": 8.38,
+  "fim": 8.6
+ },
+ {
+  "palavra": "45",
+  "ini": 8.6,
+  "fim": 9.3
+ },
+ {
+  "palavra": "atividades",
+  "ini": 9.3,
+  "fim": 9.86
+ },
+ {
+  "palavra": "ilustradas",
+  "ini": 9.86,
+  "fim": 10.46
+ },
+ {
+  "palavra": "para",
+  "ini": 10.46,
+  "fim": 10.78
+ },
+ {
+  "palavra": "crianças",
+  "ini": 10.78,
+  "fim": 11.1
+ },
+ {
+  "palavra": "de",
+  "ini": 11.1,
+  "fim": 11.36
+ },
+ {
+  "palavra": "4",
+  "ini": 11.36,
+  "fim": 11.66
+ },
+ {
+  "palavra": "a",
+  "ini": 11.66,
+  "fim": 11.8
+ },
+ {
+  "palavra": "6",
+  "ini": 11.8,
+  "fim": 12.0
+ },
+ {
+  "palavra": "anos",
+  "ini": 12.0,
+  "fim": 12.36
+ },
+ {
+  "palavra": "aprenderem",
+  "ini": 12.36,
+  "fim": 13.08
+ },
+ {
+  "palavra": "como",
+  "ini": 13.08,
+  "fim": 13.38
+ },
+ {
+  "palavra": "o",
+  "ini": 13.38,
+  "fim": 13.92
+ },
+ {
+  "palavra": "próprio",
+  "ini": 13.92,
+  "fim": 13.92
+ },
+ {
+  "palavra": "corpo",
+  "ini": 13.92,
+  "fim": 14.18
+ },
+ {
+  "palavra": "funciona.",
+  "ini": 14.18,
+  "fim": 14.72
+ },
+ {
+  "palavra": "Seu",
+  "ini": 14.92,
+  "fim": 15.08
+ },
+ {
+  "palavra": "filho",
+  "ini": 15.08,
+  "fim": 15.2
+ },
+ {
+  "palavra": "vai",
+  "ini": 15.2,
+  "fim": 15.38
+ },
+ {
+  "palavra": "pintar,",
+  "ini": 15.38,
+  "fim": 15.9
+ },
+ {
+  "palavra": "desenhar,",
+  "ini": 16.1,
+  "fim": 16.58
+ },
+ {
+  "palavra": "completar",
+  "ini": 16.8,
+  "fim": 17.14
+ },
+ {
+  "palavra": "palavras",
+  "ini": 17.14,
+  "fim": 17.62
+ },
+ {
+  "palavra": "e",
+  "ini": 17.62,
+  "fim": 18.1
+ },
+ {
+  "palavra": "descobrir",
+  "ini": 18.1,
+  "fim": 18.44
+ },
+ {
+  "palavra": "para",
+  "ini": 18.44,
+  "fim": 18.72
+ },
+ {
+  "palavra": "que",
+  "ini": 18.72,
+  "fim": 19.0
+ },
+ {
+  "palavra": "servem",
+  "ini": 19.0,
+  "fim": 19.48
+ },
+ {
+  "palavra": "os",
+  "ini": 19.48,
+  "fim": 19.56
+ },
+ {
+  "palavra": "principais",
+  "ini": 19.56,
+  "fim": 20.18
+ },
+ {
+  "palavra": "órgãos",
+  "ini": 20.18,
+  "fim": 20.6
+ },
+ {
+  "palavra": "do",
+  "ini": 20.6,
+  "fim": 20.72
+ },
+ {
+  "palavra": "corpo",
+  "ini": 20.72,
+  "fim": 20.9
+ },
+ {
+  "palavra": "humano.",
+  "ini": 20.9,
+  "fim": 21.26
+ },
+ {
+  "palavra": "Você",
+  "ini": 21.38,
+  "fim": 21.54
+ },
+ {
+  "palavra": "pode",
+  "ini": 21.54,
+  "fim": 21.74
+ },
+ {
+  "palavra": "baixar",
+  "ini": 21.74,
+  "fim": 22.22
+ },
+ {
+  "palavra": "e",
+  "ini": 22.22,
+  "fim": 22.36
+ },
+ {
+  "palavra": "imprimir",
+  "ini": 22.36,
+  "fim": 22.7
+ },
+ {
+  "palavra": "as",
+  "ini": 22.7,
+  "fim": 22.8
+ },
+ {
+  "palavra": "atividades",
+  "ini": 22.8,
+  "fim": 23.28
+ },
+ {
+  "palavra": "e",
+  "ini": 23.28,
+  "fim": 23.76
+ },
+ {
+  "palavra": "acompanhar",
+  "ini": 23.76,
+  "fim": 24.18
+ },
+ {
+  "palavra": "tudo",
+  "ini": 24.18,
+  "fim": 24.42
+ },
+ {
+  "palavra": "pela",
+  "ini": 24.42,
+  "fim": 24.72
+ },
+ {
+  "palavra": "plataforma,",
+  "ini": 24.72,
+  "fim": 25.28
+ },
+ {
+  "palavra": "que",
+  "ini": 25.52,
+  "fim": 25.72
+ },
+ {
+  "palavra": "possui",
+  "ini": 25.72,
+  "fim": 26.0
+ },
+ {
+  "palavra": "uma",
+  "ini": 26.0,
+  "fim": 26.16
+ },
+ {
+  "palavra": "barra",
+  "ini": 26.16,
+  "fim": 26.5
+ },
+ {
+  "palavra": "de",
+  "ini": 26.5,
+  "fim": 26.58
+ },
+ {
+  "palavra": "progresso",
+  "ini": 26.58,
+  "fim": 27.04
+ },
+ {
+  "palavra": "para",
+  "ini": 27.04,
+  "fim": 27.24
+ },
+ {
+  "palavra": "incentivar",
+  "ini": 27.24,
+  "fim": 27.74
+ },
+ {
+  "palavra": "cada",
+  "ini": 27.74,
+  "fim": 28.1
+ },
+ {
+  "palavra": "nova",
+  "ini": 28.1,
+  "fim": 28.46
+ },
+ {
+  "palavra": "descoberta.",
+  "ini": 28.46,
+  "fim": 29.12
+ },
+ {
+  "palavra": "Tudo",
+  "ini": 29.12,
+  "fim": 29.34
+ },
+ {
+  "palavra": "isso",
+  "ini": 29.34,
+  "fim": 29.66
+ },
+ {
+  "palavra": "por",
+  "ini": 29.66,
+  "fim": 29.86
+ },
+ {
+  "palavra": "apenas",
+  "ini": 29.86,
+  "fim": 30.16
+ },
+ {
+  "palavra": "R",
+  "ini": 30.16,
+  "fim": 30.46
+ },
+ {
+  "palavra": "$",
+  "ini": 30.46,
+  "fim": 30.84
+ },
+ {
+  "palavra": "9",
+  "ini": 30.84,
+  "fim": 30.84
+ },
+ {
+  "palavra": ",90,",
+  "ini": 30.84,
+  "fim": 31.56
+ },
+ {
+  "palavra": "com",
+  "ini": 32.0,
+  "fim": 32.44
+ },
+ {
+  "palavra": "7",
+  "ini": 32.44,
+  "fim": 32.86
+ },
+ {
+  "palavra": "dias",
+  "ini": 32.86,
+  "fim": 33.18
+ },
+ {
+  "palavra": "de",
+  "ini": 33.18,
+  "fim": 33.26
+ },
+ {
+  "palavra": "garantia.",
+  "ini": 33.26,
+  "fim": 33.82
+ },
+ {
+  "palavra": "Clique",
+  "ini": 33.9,
+  "fim": 34.12
+ },
+ {
+  "palavra": "em",
+  "ini": 34.12,
+  "fim": 34.22
+ },
+ {
+  "palavra": "Saiba",
+  "ini": 34.22,
+  "fim": 34.58
+ },
+ {
+  "palavra": "Mais",
+  "ini": 34.58,
+  "fim": 34.84
+ },
+ {
+  "palavra": "e",
+  "ini": 34.84,
+  "fim": 35.1
+ },
+ {
+  "palavra": "ofereça",
+  "ini": 35.1,
+  "fim": 35.48
+ },
+ {
+  "palavra": "ao",
+  "ini": 35.48,
+  "fim": 35.58
+ },
+ {
+  "palavra": "seu",
+  "ini": 35.58,
+  "fim": 35.68
+ },
+ {
+  "palavra": "filho",
+  "ini": 35.68,
+  "fim": 35.94
+ },
+ {
+  "palavra": "uma",
+  "ini": 35.94,
+  "fim": 36.16
+ },
+ {
+  "palavra": "nova",
+  "ini": 36.16,
+  "fim": 36.5
+ },
+ {
+  "palavra": "maneira",
+  "ini": 36.5,
+  "fim": 36.9
+ },
+ {
+  "palavra": "de",
+  "ini": 36.9,
+  "fim": 37.04
+ },
+ {
+  "palavra": "aprender",
+  "ini": 37.04,
+  "fim": 37.36
+ },
+ {
+  "palavra": "brincando.",
+  "ini": 37.36,
+  "fim": 38.0
+ }
+]
