@@ -43,15 +43,13 @@
   {
    "palavra_idx": 23,
    "palavra": "uma",
-   "arquivo": "clips_tiktok/v3/d_anatomy.with.me_7712565538253245710.mp4",
-   "ss": 20.0,
-   "zoom": 1.3,
-   "cy": 0.05
+   "arquivo": "gravacoes/g_pc_inicio.mp4",
+   "ss": 0
   },
   {
    "palavra_idx": 26,
    "palavra": "que",
-   "arquivo": "gravacoes/g_folha_pele.mp4",
+   "arquivo": "gravacoes/g_pc_pulmoes.mp4",
    "ss": 0
   },
   {
@@ -63,7 +61,7 @@
   {
    "palavra_idx": 37,
    "palavra": "São",
-   "arquivo": "gravacoes/g_grade_ferias.mp4",
+   "arquivo": "gravacoes/g_pc_atividades.mp4",
    "ss": 0
   },
   {
@@ -89,15 +87,14 @@
   {
    "palavra_idx": 54,
    "palavra": "Tudo",
-   "arquivo": "gravacoes/g_plataforma_trilha.mp4",
+   "arquivo": "gravacoes/g_cel_progresso.mp4",
    "ss": 0
   },
   {
    "palavra_idx": 61,
    "palavra": "com",
-   "arquivo": "clips_tiktok/v3/f_habibdrawingschool_7685180992222416146.mp4",
-   "ss": 6.0,
-   "zoom": 1.3
+   "arquivo": "gravacoes/g_pc_desenhar.mp4",
+   "ss": 0
   },
   {
    "palavra_idx": 66,
