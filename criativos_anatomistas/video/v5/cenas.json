@@ -25,9 +25,9 @@
   {
    "palavra_idx": 0,
    "palavra": "Eu",
-   "arquivo": "clips_tiktok/v5/1_anatomy.with.me_7689917007973698830.mp4",
-   "ss": 9.0,
-   "zoom": 1.1
+   "arquivo": "clips_flow/flow_colorindo_juntas_lento.mp4",
+   "ss": 0,
+   "zoom": 1.05
   },
   {
    "palavra_idx": 16,
@@ -39,21 +39,17 @@
   {
    "palavra_idx": 23,
    "palavra": "agora",
-   "arquivo": "clips_tiktok/v3/e_habibdrawingschool_7590036934320229640.mp4",
-   "ss": 12.0,
-   "zoom": 1.3
+   "arquivo": "clips_tiktok/v5/1_anatomy.with.me_7689917007973698830.mp4",
+   "ss": 9.0,
+   "zoom": 1.1
   },
   {
    "palavra_idx": 35,
    "palavra": "Eu",
-   "arquivo": "gravacoes/g_imprimir.mp4",
-   "ss": 0
-  },
-  {
-   "palavra_idx": 39,
-   "palavra": "dos",
-   "arquivo": "gravacoes/g_capa.mp4",
-   "ss": 0
+   "arquivo": "clips_flow/flow_impressora.mp4",
+   "ss": 0.6,
+   "zoom": 1.2,
+   "cy": 1.0
   },
   {
    "palavra_idx": 42,
