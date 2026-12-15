@@ -2,6 +2,15 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## v9 — `video/v9/criativo_pequenos_anatomistas_v9.mp4`
+Mesmo visual da v5 com narração "Raquel" nova (`gravacoes/narracao_raquel6.mp3`), preço **R$9,90** e cartão com a imagem nova do kit. O áudio tem "com **um** lápis de cor" (uma palavra a mais), então os índices das cenas da v5 a partir da palavra 32 foram somados em 1. Abertura do Flow desacelerada para 0,79× (`clips_flow/flow_colorindo_juntas_lento079.mp4`). Cartão final na palavra 100 ("R$9,90.").
+```bash
+ffmpeg -i clips_flow/flow_colorindo_juntas.mp4 -an -vf "setpts=PTS/0.79,fps=30" -c:v libx264 -crf 16 clips_flow/flow_colorindo_juntas_lento079.mp4
+python3 scripts/audio_synth.py 39 v9
+python3 scripts/montagem.py v9 --ate 33   # prévia
+python3 scripts/montagem.py v9            # final
+```
+
 ## v8 — `video/v8/criativo_pequenos_anatomistas_v8.mp4`
 Mesmo visual da v4 com narração "Raquel" nova (`gravacoes/narracao_raquel5.mp3`), preço **R$9,90** e cartão com a imagem nova do kit (`"hero": "mockup_hero_v7.png"`). Sem a parte dos bônus: cenas da v4 até a palavra 87, cartão final na palavra 88 ("9 reais e 90 centavos" → legenda "R$9,90."). Legenda corrigida: "Marco"→"marca", "Padamento"→"Pagamento".
 ```bash
