@@ -59,20 +59,28 @@ def sparkle(base, t, pts, seed=0):
 
 # ---------------- cenas
 CAPA = page('livro-01', 700)
-def capa(t):
-    im = BG.copy(); u = ease_out(t / 0.6)
-    place(im, page('bonus1-01', 430), lerp(540, 250, u), 1030, rot=lerp(0, 12, u), a=min(1, t / 0.3))
-    place(im, page('bonus2-07', 430), lerp(540, 830, u), 1030, rot=lerp(0, -12, u), a=min(1, t / 0.3))
+def capa_f(esq='bonus1-01', dir='bonus2-07'):
+    E, D = page(esq, 430), page(dir, 430)
+    def f(t): return capa(t, E, D)
+    return f
+def capa(t, E=None, D=None):
+    im = BG.copy(); u = ease_out(t / 0.6); E = E or page('bonus1-01', 430); D = D or page('bonus2-07', 430)
+    place(im, E, lerp(540, 250, u), 1030, rot=lerp(0, 12, u), a=min(1, t / 0.3))
+    place(im, D, lerp(540, 830, u), 1030, rot=lerp(0, -12, u), a=min(1, t / 0.3))
     s = lerp(0.6, 1.0, back(t / 0.55)) * (1 + 0.015 * math.sin(t * 2)); place(im, CAPA, 540, 1010 + 8 * math.sin(t * 1.6), s=s, rot=1.5 * math.sin(t * 1.2))
     sparkle(im, t, [(150, 620), (930, 600), (140, 1420), (950, 1440)]); return im
 
 GRADE = [page(f'livro-{k:02d}', 300) for k in range(2, 47)]
-def grade(t):
+def grade_f(nomes, rotulo='45 ATIVIDADES'):
+    G = [page(n, 300) for n in nomes]
+    def f(t): return grade(t, G, rotulo)
+    return f
+def grade(t, G=None, rotulo='45 ATIVIDADES'):
     im = BG.copy(); col_x = [195, 540, 885]; gap = 410; off = t * 150
-    for i, p in enumerate(GRADE):
+    for i, p in enumerate(G or GRADE):
         c = i % 3; r = i // 3; y = 520 + r * gap - off - (gap / 2 if c == 1 else 0) + (1 - ease_out(t / 0.5)) * 500
         if -300 < y < VH + 300: place(im, p, col_x[c], y, rot=(-3, 2, -2)[c])
-    pl = pill('45 ATIVIDADES', 84, fill=YELLOW, fg=PURPLE_D); place(im, pl, 540, 1440, s=back((t - 0.3) / 0.4) * (1 + 0.03 * math.sin(t * 5)), sh=True)
+    pl = pill(rotulo, 84, fill=YELLOW, fg=PURPLE_D); place(im, pl, 540, 1440, s=back((t - 0.3) / 0.4) * (1 + 0.03 * math.sin(t * 5)), sh=True)
     return im
 
 def folha(name, rot0=-4):
@@ -99,13 +107,13 @@ TH = {n: page(n, 120) for n, _ in ATIV}
 def check(d, cx, cy, r, on):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GREEN if on else (235, 230, 245), outline=None if on else (200, 190, 225), width=4)
     if on: d.line([(cx - r * 0.45, cy + 2), (cx - r * 0.1, cy + r * 0.38), (cx + r * 0.5, cy - r * 0.35)], fill=WHITE, width=9, joint='curve')
-def plataforma(t):
+def plataforma(t, ATIV=ATIV, TH=TH, titulo='Pequenos Anatomistas', sub='Seu progresso'):
     im = BG.copy(); u = ease_out(t / 0.5); x0, y0, w, h = 110, int(lerp(700, 500, u)), 860, 1000
     card = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(card)
     d.rounded_rectangle((0, 0, w, h), 46, fill=WHITE); d.rounded_rectangle((0, 0, w, 150), 46, fill=PURPLE); d.rectangle((0, 100, w, 150), fill=PURPLE)
-    d.text((48, 75), 'Pequenos Anatomistas', font=font(58), fill=WHITE, anchor='lm')
+    d.text((48, 75), titulo, font=font(58), fill=WHITE, anchor='lm')
     done = sum(1 for i in range(len(ATIV)) if t > 0.9 + i * 0.85); prog = 0.18 + 0.12 * min(done, 4) + 0.1 * min(1, max(0, (t - 0.9) / (0.85 * 4)))
-    d.text((48, 210), 'Seu progresso', font=font(40), fill=(90, 70, 130), anchor='lm'); d.text((w - 48, 210), f'{int(prog * 45)}/45', font=font(40), fill=PURPLE, anchor='rm')
+    d.text((48, 210), sub, font=font(40), fill=(90, 70, 130), anchor='lm'); d.text((w - 48, 210), f'{int(prog * 45)}/45', font=font(40), fill=PURPLE, anchor='rm')
     d.rounded_rectangle((48, 245, w - 48, 285), 20, fill=(236, 230, 250)); d.rounded_rectangle((48, 245, 48 + max(40, (w - 96) * prog), 285), 20, fill=GREEN)
     for i, (n, lab) in enumerate(ATIV):
         y = 330 + i * 130; d.rounded_rectangle((36, y, w - 36, y + 112), 26, fill=(248, 245, 255))
@@ -126,16 +134,16 @@ def plataforma(t):
     return im
 
 # folha "Vamos colorir: coração" sendo pintada de verdade, com lápis de cor vermelho percorrendo o desenho
-def colorindo_coracao():
-    src = Image.open(os.path.join(PG, 'livro-15.jpg')).convert('RGB'); W, H = src.size
-    m = np.array(Image.open(os.path.join(ROOT, 'mockups', 'coracao_mascara.png'))) > 127
+def colorindo_coracao(pagina='livro-15', mascara='coracao_mascara.png', base=(226, 58, 70), azul_xy=(245, 520), caixa=(110, 560, 290, 780), lapis_cor=(214, 40, 52), tempos=(0.35, 2.9)):
+    src = Image.open(os.path.join(PG, pagina + '.jpg')).convert('RGB'); W, H = src.size
+    m = np.array(Image.open(os.path.join(ROOT, 'mockups', mascara))) > 127
     yy, xx = np.mgrid[0:H, 0:W]; rng = np.random.default_rng(4)
-    col = np.zeros((H, W, 3), np.float32); col[:] = (226, 58, 70)
-    azul = (xx < 245) & (yy < 520); col[azul] = (74, 118, 222)                       # veia cava em azul, resto vermelho
+    col = np.zeros((H, W, 3), np.float32); col[:] = base
+    if azul_xy: azul = (xx < azul_xy[0]) & (yy < azul_xy[1]); col[azul] = (74, 118, 222)   # veia cava em azul, resto vermelho
     col *= (0.86 + 0.14 * rng.random((H, W)))[..., None]                                   # textura de lápis de cor
     tinta = Image.fromarray(col.clip(0, 255).astype(np.uint8))
     # caminho do lápis: zigue-zague em diagonal cobrindo o coração
-    x0, x1, y0, y1 = 110, 560, 290, 780; pts = []; rows = 16
+    x0, x1, y0, y1 = caixa; pts = []; rows = 16
     for r in range(rows + 1):
         y = y0 + (y1 - y0) * r / rows; a, b = (x0, x1) if r % 2 == 0 else (x1, x0); pts += [(a, y - 28), (b, y + 28)]
     seg = [math.dist(p, q) for p, q in zip(pts, pts[1:])]; L = sum(seg)
@@ -145,10 +153,10 @@ def colorindo_coracao():
             d -= s
         return pts[-1]
     lapis = Image.new('RGBA', (60, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(lapis)
-    d.rectangle((6, 90, 54, 420), fill=(214, 40, 52)); d.rectangle((6, 90, 22, 420), fill=(240, 80, 88))
+    d.rectangle((6, 90, 54, 420), fill=lapis_cor); d.rectangle((6, 90, 22, 420), fill=(240, 80, 88))
     d.polygon([(6, 90), (54, 90), (30, 8)], fill=(238, 200, 150)); d.polygon([(22, 40), (38, 40), (30, 8)], fill=(200, 30, 45))
     lapis = lapis.rotate(-35, resample=Image.BICUBIC, expand=True)
-    T0, T1 = 0.35, 2.9
+    T0, T1 = tempos
     def f(t):
         im = BG.copy(); u = ease_out(t / 0.45); prog = min(1, max(0, (t - T0) / (T1 - T0)))
         rev = Image.new('L', (W, H), 0); dr = ImageDraw.Draw(rev); dd = prog * L; acc = 0; cur = pts[0]
@@ -169,7 +177,17 @@ def colorindo_coracao():
         return im
     return f
 
+ATIV3 = [('livro-27', 'Vamos colorir: Cérebro'), ('livro-22', 'Vamos colorir: Rins'), ('livro-44', 'Vamos completar: Boca'), ('livro-35', 'Vamos desenhar: Pulmões'), ('livro-10', 'Pele, ossos e músculos')]
+TH3 = {n: page(n, 120) for n, _ in ATIV3}
 CENAS = {
+    'capa_ferias': capa_f('bonus1-10', 'bonus2-18'),
+    'grade_ferias': grade_f([f'livro-{k:02d}' for k in list(range(13, 47)) + list(range(2, 13))]),
+    'plataforma_trilha': lambda t: plataforma(t, ATIV3, TH3, 'Trilha de aprendizado', 'Atividades feitas'),
+    'colorindo_cerebro': colorindo_coracao('livro-27', 'cerebro_mascara.png', base=(238, 120, 160), azul_xy=None, caixa=(150, 590, 295, 740), lapis_cor=(226, 90, 140), tempos=(0.2, 1.9)),
+    'folha_pele': folha('livro-10', -3), 'folha_rins': folha('livro-22', 3),
+    'imprimir': leque(['livro-22', 'livro-35', 'livro-44', 'livro-19', 'livro-09'], 'BAIXE E IMPRIMA'),
+    'flashcards2': leque(['bonus1-03', 'bonus1-04', 'bonus1-06', 'bonus1-07', 'bonus1-10'], '80 FLASHCARDS'),
+    'colecao2': leque(['bonus2-21', 'bonus2-25', 'bonus2-18', 'bonus2-31', 'bonus2-09'], '+30 DESENHOS PARA COLORIR'),
     'colorindo_coracao': colorindo_coracao(),
     'capa': capa, 'grade': grade, 'plataforma': plataforma,
     'folha_orgaos': folha('livro-07', -3), 'folha_coracao_colorir': folha('livro-15', 3), 'folha_desenhar': folha('livro-31', -3),
