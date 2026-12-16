@@ -28,7 +28,7 @@ python3 scripts/montagem.py v7            # final
 ```
 
 ## v6 — `video/v6/criativo_pequenos_anatomistas_v6.mp4`
-1080×1920, 39,7 s, -16 LUFS. Mesmo visual da v2 com narração "Raquel" nova (`gravacoes/narracao_raquel3.mp3`) e preço **R$9,90** (topo, selo e legenda). Áudio sem a parte dos bônus: cenas da v2 até a palavra 86, cartão final na palavra 87 ("Tudo").
+1080×1920, 39,7 s, -16 LUFS. Mesmo visual da v2 com narração "Raquel" nova (`gravacoes/narracao_raquel3.mp3`) e preço **R$9,90** (topo, selo e legenda). Cartão com a imagem nova do kit (`"hero": "mockup_hero_v7.png"`). Áudio sem a parte dos bônus: cenas da v2 até a palavra 86, cartão final na palavra 87 ("Tudo").
 ```bash
 python3 scripts/audio_synth.py 42 v6
 python3 scripts/montagem.py v6 --ate 33   # prévia
