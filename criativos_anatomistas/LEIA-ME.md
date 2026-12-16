@@ -2,6 +2,10 @@
 
 Página: https://aprimorione.com.br/pequenos-anatomistas · R$ 27 · narração "Roberta" (ElevenLabs) em `gravacoes/narracao_roberta.mp3`.
 
+## Imagens (`imagens/`)
+- `criativo_estatico_ferias_r9_90.webp`: criativo estático "Mãe, chegaram as férias escolares!", R$9,90.
+- `mockup_kit_novo.webp`: imagem nova do kit, usada no card final da v6 à v9.
+
 ## v9 — `video/v9/criativo_pequenos_anatomistas_v9.mp4`
 Mesmo visual da v5 com narração "Raquel" nova (`gravacoes/narracao_raquel6.mp3`), preço **R$9,90** e cartão com a imagem nova do kit. O áudio tem "com **um** lápis de cor" (uma palavra a mais), então os índices das cenas da v5 a partir da palavra 32 foram somados em 1. Abertura do Flow desacelerada para 0,79× (`clips_flow/flow_colorindo_juntas_lento079.mp4`). Cartão final na palavra 100 ("R$9,90.").
 ```bash
