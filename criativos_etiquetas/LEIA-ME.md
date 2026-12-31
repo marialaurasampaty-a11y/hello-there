@@ -18,7 +18,7 @@ python3 scripts/montagem.py v1
 ```
 
 ## v2 — prévia `video/v2/previa_etiquetas_v2.mp4`
-Igual à v1, trocando a tela simulada (`g_digitando`) e o leque pelas gravações reais: `gravacoes/gerador_computador.mov` (site do gerador, no notebook: `g_pc_nome`, `g_pc_tema`, `g_pc_pdf`), `gravacoes/gerador_whatsapp.mp4` (celular: `g_cel_gerador`) e `gravacoes/produto_5.mp4` (folhas nas mãos). `scripts/gerador_real.py` gera essas cenas e corta a barra do navegador (endereço e caminho do arquivo).
+Igual à v1, trocando a tela simulada (`g_digitando`) e o leque pelas gravações reais: `gravacoes/gerador_computador.mov` (site do gerador, no notebook: `g_pc_nome`, `g_pc_tema`, `g_pc_pdf`), `gravacoes/gerador_whatsapp.mp4` (celular, em tela cheia: `gerador_whatsapp_tela_cheia.mp4`) e `gravacoes/produto_5.mp4` (folhas nas mãos). `scripts/gerador_real.py` gera essas cenas e corta a barra do navegador (endereço e caminho do arquivo).
 ```bash
 python3 scripts/gerador_real.py
 python3 scripts/montagem.py v2
