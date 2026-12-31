@@ -1,0 +1,98 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "VOCÊ JÁ VENDE",
+   "ETIQUETA ESCOLAR?"
+  ],
+  "ate_s": 4.42
+ },
+ "frase_topo": [
+  "GERADOR DE ETIQUETAS",
+  "SEM CANVA ATÉ TARDE"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Você",
+   "arquivo": "gravacoes/g_pc_galeria.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 8,
+   "palavra": "Como",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 16,
+   "palavra": "É",
+   "arquivo": "gravacoes/produto_2.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 22,
+   "palavra": "e",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 30,
+   "palavra": "arrumando",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 34,
+   "palavra": "e",
+   "arquivo": "gravacoes/produto_1.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 43,
+   "palavra": "Esse",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 2.8
+  },
+  {
+   "palavra_idx": 49,
+   "palavra": "No",
+   "arquivo": "gravacoes/gerador_whatsapp_tela_cheia.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 62,
+   "palavra": "Digita",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 65,
+   "palavra": "escolha",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 69,
+   "palavra": "a",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 76,
+   "palavra": "Ele",
+   "card": true
+  }
+ ],
+ "sem_chaching": true
+}

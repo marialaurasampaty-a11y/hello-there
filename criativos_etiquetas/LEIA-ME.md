@@ -58,3 +58,11 @@ python3 scripts/audio_synth.py 30 v6
 python3 scripts/montagem.py v6 --ate 15   # prévia
 python3 scripts/montagem.py v6            # final
 ```
+
+## v7 — prévia 15 s `video/v7/previa_15s_etiquetas_v7.mp4`
+Narração `gravacoes/narracao_v7.mp3` (para quem já vende etiqueta). Abertura: gerador no notebook com os temas trocando (`g_pc_galeria`) e "VOCÊ JÁ VENDE / ETIQUETA ESCOLAR?"; topo "GERADOR DE ETIQUETAS / SEM CANVA ATÉ TARDE". Sem som de caixa registradora. Whisper corrigido: "vem de"→"vende", "nem sagem"→"mensagem", "peça"→"pressa".
+```bash
+python3 scripts/audio_synth.py 30 v7
+python3 scripts/montagem.py v7 --ate 15   # prévia
+python3 scripts/montagem.py v7            # final
+```
