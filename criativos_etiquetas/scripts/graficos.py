@@ -105,7 +105,7 @@ def digitando_f(nome='Lucas', t_tipo=(0.25, 1.4), t_tema=1.75, t_gerar=2.2, t_fo
     return f
 
 
-def dificil_f():
+def dificil_f(label='UM NOME DE CADA VEZ'):
     """jeito antigo: folha em branco recebendo uma etiqueta de cada vez, torta, com relógio correndo"""
     src = Image.open(os.path.join(PG, 'lucas-1.jpg')).convert('RGB'); W, H = src.size
     lab = src.crop((int(W * 0.035), int(H * 0.05), int(W * 0.49), int(H * 0.155))).resize((270, 83), Image.LANCZOS).convert('RGBA')
@@ -129,12 +129,13 @@ def dificil_f():
         d2.ellipse((cx - R - 8, cy - R - 8, cx + R + 8, cy + R + 8), fill=RED); d2.ellipse((cx - R, cy - R, cx + R, cy + R), fill=WHITE)
         a = t * 2.4; d2.line((cx, cy, cx + 0.8 * R * math.sin(a), cy - 0.8 * R * math.cos(a)), fill=NAVY, width=9)
         b = t * 0.2; d2.line((cx, cy, cx + 0.5 * R * math.sin(b), cy - 0.5 * R * math.cos(b)), fill=NAVY, width=12); d2.ellipse((cx - 10, cy - 10, cx + 10, cy + 10), fill=NAVY)
-        pl = pill('UM NOME DE CADA VEZ', 64, fill=RED, sombra=(150, 30, 30)); place(im, pl, 540, 1500, s=back((t - 0.4) / 0.4) * (1 + 0.03 * math.sin(t * 5)))
+        pl = pill(label, 64, fill=RED, sombra=(150, 30, 30)); place(im, pl, 540, 1500, s=back((t - 0.4) / 0.4) * (1 + 0.03 * math.sin(t * 5)))
         return im
     return f
 
 CENAS = {
     'dificil': dificil_f(),
+    'dificil_canva': dificil_f('CANVA? CURSO? PC BOM?'),
     'leque': leque_f('COM O NOME DA CRIANÇA'),
     'folha_lucas': folha_f('lucas', 'PRONTA PARA IMPRIMIR'),
     'digitando': digitando_f(),

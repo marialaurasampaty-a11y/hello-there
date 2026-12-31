@@ -1,0 +1,86 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "VOCÊ AMA PAPELARIA?",
+   "ESSE VÍDEO É PRA VOCÊ"
+  ],
+  "ate_s": 4.26
+ },
+ "frase_topo": [
+  "GERADOR DE ETIQUETAS",
+  "FAÇA ATÉ PELO CELULAR"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Se",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 17,
+   "palavra": "Tem",
+   "arquivo": "gravacoes/g_pc_galeria.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 32,
+   "palavra": "O",
+   "arquivo": "gravacoes/g_dificil_canva.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 49,
+   "palavra": "Não",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 51,
+   "palavra": "No",
+   "arquivo": "gravacoes/gerador_whatsapp_tela_cheia.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 63,
+   "palavra": "Põe",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 66,
+   "palavra": "escolhe",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 69,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 74,
+   "palavra": "pronta",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 2.8
+  },
+  {
+   "palavra_idx": 79,
+   "palavra": "E",
+   "card": true
+  }
+ ],
+ "sem_chaching": true
+}

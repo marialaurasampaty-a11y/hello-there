@@ -32,3 +32,13 @@ python3 scripts/audio_synth.py 28 v3
 python3 scripts/montagem.py v3 --ate 15   # prévia
 python3 scripts/montagem.py v3            # final
 ```
+
+## v4 — prévia 15 s `video/v4/previa_15s_etiquetas_v4.mp4`
+Narração `gravacoes/narracao_v4.mp3` (papelaria). Abertura: folha rosa saindo da impressora (`produto_3.mp4`) com "VOCÊ AMA PAPELARIA? / ESSE VÍDEO É PRA VOCÊ"; topo "GERADOR DE ETIQUETAS / FAÇA ATÉ PELO CELULAR". Cenas novas `g_pc_galeria` (temas trocando no notebook) e `g_dificil_canva` (selo "CANVA? CURSO? PC BOM?"). Sem som de caixa registradora.
+```bash
+python3 scripts/gerador_real.py pc_galeria
+python3 scripts/graficos.py dificil_canva
+python3 scripts/audio_synth.py 29 v4
+python3 scripts/montagem.py v4 --ate 15   # prévia
+python3 scripts/montagem.py v4            # final
+```

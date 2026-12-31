@@ -43,6 +43,7 @@ def render(nome, src, ss, tipo, dur=6.0, crop=None, zoom='min(1+0.0008*on,1.05)'
 PC = '1590:973:200:107'          # site do gerador, sem a barra do navegador
 CENAS = [('pc_nome', 'gerador_computador.mov', 0.0, 'note', PC),          # digita "Maria"
          ('pc_tema', 'gerador_computador.mov', 4.0, 'note', PC),          # troca de tema, prévia muda
+         ('pc_galeria', 'gerador_computador.mov', 8.0, 'note', PC),       # galeria de temas trocando
          ('pc_pdf', 'gerador_computador.mov', 28.3, 'note', PC),          # PDF da folha pronta
          ('cel_gerador', 'gerador_whatsapp.mp4', 0.0, 'cel', '464:832:0:0')]   # celular: escolhe tema da Helena
 if __name__ == '__main__':

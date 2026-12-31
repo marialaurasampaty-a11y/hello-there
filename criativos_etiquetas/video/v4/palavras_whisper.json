@@ -1,0 +1,492 @@
+[
+ {
+  "palavra": "Se",
+  "ini": 0.0,
+  "fim": 0.14
+ },
+ {
+  "palavra": "você",
+  "ini": 0.14,
+  "fim": 0.34
+ },
+ {
+  "palavra": "ama",
+  "ini": 0.34,
+  "fim": 0.72
+ },
+ {
+  "palavra": "papelaria",
+  "ini": 0.72,
+  "fim": 1.26
+ },
+ {
+  "palavra": "e",
+  "ini": 1.26,
+  "fim": 1.44
+ },
+ {
+  "palavra": "sempre",
+  "ini": 1.44,
+  "fim": 1.76
+ },
+ {
+  "palavra": "quis",
+  "ini": 1.76,
+  "fim": 1.94
+ },
+ {
+  "palavra": "ganhar",
+  "ini": 1.94,
+  "fim": 2.14
+ },
+ {
+  "palavra": "um",
+  "ini": 2.14,
+  "fim": 2.24
+ },
+ {
+  "palavra": "dinheiro",
+  "ini": 2.24,
+  "fim": 2.46
+ },
+ {
+  "palavra": "com",
+  "ini": 2.46,
+  "fim": 2.62
+ },
+ {
+  "palavra": "isso,",
+  "ini": 2.62,
+  "fim": 2.88
+ },
+ {
+  "palavra": "esse",
+  "ini": 3.04,
+  "fim": 3.22
+ },
+ {
+  "palavra": "vídeo",
+  "ini": 3.22,
+  "fim": 3.46
+ },
+ {
+  "palavra": "é",
+  "ini": 3.46,
+  "fim": 3.58
+ },
+ {
+  "palavra": "pra",
+  "ini": 3.58,
+  "fim": 3.74
+ },
+ {
+  "palavra": "você.",
+  "ini": 3.74,
+  "fim": 4.06
+ },
+ {
+  "palavra": "Tem",
+  "ini": 4.26,
+  "fim": 4.34
+ },
+ {
+  "palavra": "dinossauro,",
+  "ini": 4.34,
+  "fim": 5.0
+ },
+ {
+  "palavra": "sereia,",
+  "ini": 5.12,
+  "fim": 5.6
+ },
+ {
+  "palavra": "futebol,",
+  "ini": 5.72,
+  "fim": 6.18
+ },
+ {
+  "palavra": "astronauta,",
+  "ini": 6.3,
+  "fim": 7.04
+ },
+ {
+  "palavra": "tudo",
+  "ini": 7.18,
+  "fim": 7.32
+ },
+ {
+  "palavra": "pra",
+  "ini": 7.32,
+  "fim": 7.54
+ },
+ {
+  "palavra": "virar",
+  "ini": 7.54,
+  "fim": 7.76
+ },
+ {
+  "palavra": "etiqueta",
+  "ini": 7.76,
+  "fim": 8.06
+ },
+ {
+  "palavra": "escolar",
+  "ini": 8.06,
+  "fim": 8.38
+ },
+ {
+  "palavra": "com",
+  "ini": 8.38,
+  "fim": 8.56
+ },
+ {
+  "palavra": "o",
+  "ini": 8.56,
+  "fim": 8.66
+ },
+ {
+  "palavra": "nome",
+  "ini": 8.66,
+  "fim": 8.86
+ },
+ {
+  "palavra": "da",
+  "ini": 8.86,
+  "fim": 8.96
+ },
+ {
+  "palavra": "criança.",
+  "ini": 8.96,
+  "fim": 9.3
+ },
+ {
+  "palavra": "O",
+  "ini": 9.5,
+  "fim": 9.56
+ },
+ {
+  "palavra": "que",
+  "ini": 9.56,
+  "fim": 9.58
+ },
+ {
+  "palavra": "segura",
+  "ini": 9.58,
+  "fim": 9.88
+ },
+ {
+  "palavra": "muita",
+  "ini": 9.88,
+  "fim": 10.16
+ },
+ {
+  "palavra": "gente",
+  "ini": 10.16,
+  "fim": 10.56
+ },
+ {
+  "palavra": "é",
+  "ini": 10.56,
+  "fim": 10.76
+ },
+ {
+  "palavra": "achar",
+  "ini": 10.76,
+  "fim": 10.96
+ },
+ {
+  "palavra": "que",
+  "ini": 10.96,
+  "fim": 11.02
+ },
+ {
+  "palavra": "precisa",
+  "ini": 11.02,
+  "fim": 11.24
+ },
+ {
+  "palavra": "ter",
+  "ini": 11.24,
+  "fim": 11.42
+ },
+ {
+  "palavra": "canva,",
+  "ini": 11.42,
+  "fim": 11.9
+ },
+ {
+  "palavra": "computador",
+  "ini": 11.98,
+  "fim": 12.3
+ },
+ {
+  "palavra": "bom",
+  "ini": 12.3,
+  "fim": 12.64
+ },
+ {
+  "palavra": "e",
+  "ini": 12.64,
+  "fim": 12.82
+ },
+ {
+  "palavra": "curto",
+  "ini": 12.82,
+  "fim": 13.14
+ },
+ {
+  "palavra": "de",
+  "ini": 13.14,
+  "fim": 13.24
+ },
+ {
+  "palavra": "design.",
+  "ini": 13.24,
+  "fim": 13.56
+ },
+ {
+  "palavra": "Não",
+  "ini": 13.8,
+  "fim": 14.04
+ },
+ {
+  "palavra": "precisa.",
+  "ini": 14.04,
+  "fim": 14.38
+ },
+ {
+  "palavra": "No",
+  "ini": 14.74,
+  "fim": 14.82
+ },
+ {
+  "palavra": "gerador",
+  "ini": 14.82,
+  "fim": 15.1
+ },
+ {
+  "palavra": "de",
+  "ini": 15.1,
+  "fim": 15.22
+ },
+ {
+  "palavra": "etiquetas",
+  "ini": 15.22,
+  "fim": 15.6
+ },
+ {
+  "palavra": "você",
+  "ini": 15.6,
+  "fim": 15.78
+ },
+ {
+  "palavra": "faz",
+  "ini": 15.78,
+  "fim": 16.0
+ },
+ {
+  "palavra": "tudo",
+  "ini": 16.0,
+  "fim": 16.3
+ },
+ {
+  "palavra": "ali",
+  "ini": 16.3,
+  "fim": 16.48
+ },
+ {
+  "palavra": "dentro,",
+  "ini": 16.48,
+  "fim": 16.76
+ },
+ {
+  "palavra": "até",
+  "ini": 16.86,
+  "fim": 17.1
+ },
+ {
+  "palavra": "pelo",
+  "ini": 17.1,
+  "fim": 17.3
+ },
+ {
+  "palavra": "celular.",
+  "ini": 17.3,
+  "fim": 17.66
+ },
+ {
+  "palavra": "Põe",
+  "ini": 17.96,
+  "fim": 18.14
+ },
+ {
+  "palavra": "o",
+  "ini": 18.14,
+  "fim": 18.16
+ },
+ {
+  "palavra": "nome,",
+  "ini": 18.16,
+  "fim": 18.44
+ },
+ {
+  "palavra": "escolhe",
+  "ini": 18.58,
+  "fim": 18.9
+ },
+ {
+  "palavra": "o",
+  "ini": 18.9,
+  "fim": 18.92
+ },
+ {
+  "palavra": "tema",
+  "ini": 18.92,
+  "fim": 19.18
+ },
+ {
+  "palavra": "e",
+  "ini": 19.18,
+  "fim": 19.48
+ },
+ {
+  "palavra": "a",
+  "ini": 19.48,
+  "fim": 19.54
+ },
+ {
+  "palavra": "folha",
+  "ini": 19.54,
+  "fim": 19.78
+ },
+ {
+  "palavra": "sai",
+  "ini": 19.78,
+  "fim": 19.94
+ },
+ {
+  "palavra": "linda,",
+  "ini": 19.94,
+  "fim": 20.44
+ },
+ {
+  "palavra": "pronta",
+  "ini": 20.62,
+  "fim": 20.86
+ },
+ {
+  "palavra": "pra",
+  "ini": 20.86,
+  "fim": 21.02
+ },
+ {
+  "palavra": "imprimir",
+  "ini": 21.02,
+  "fim": 21.38
+ },
+ {
+  "palavra": "e",
+  "ini": 21.38,
+  "fim": 21.42
+ },
+ {
+  "palavra": "vender.",
+  "ini": 21.42,
+  "fim": 21.62
+ },
+ {
+  "palavra": "E",
+  "ini": 21.88,
+  "fim": 21.96
+ },
+ {
+  "palavra": "ele",
+  "ini": 21.96,
+  "fim": 22.06
+ },
+ {
+  "palavra": "está",
+  "ini": 22.06,
+  "fim": 22.2
+ },
+ {
+  "palavra": "por",
+  "ini": 22.2,
+  "fim": 22.4
+ },
+ {
+  "palavra": "10",
+  "ini": 22.4,
+  "fim": 22.74
+ },
+ {
+  "palavra": "reais,",
+  "ini": 22.74,
+  "fim": 23.0
+ },
+ {
+  "palavra": "uma",
+  "ini": 23.26,
+  "fim": 23.46
+ },
+ {
+  "palavra": "vez",
+  "ini": 23.46,
+  "fim": 23.64
+ },
+ {
+  "palavra": "só.",
+  "ini": 23.64,
+  "fim": 23.88
+ },
+ {
+  "palavra": "Toca",
+  "ini": 24.08,
+  "fim": 24.3
+ },
+ {
+  "palavra": "no",
+  "ini": 24.3,
+  "fim": 24.36
+ },
+ {
+  "palavra": "botão",
+  "ini": 24.36,
+  "fim": 24.58
+ },
+ {
+  "palavra": "abaixo",
+  "ini": 24.58,
+  "fim": 24.98
+ },
+ {
+  "palavra": "e",
+  "ini": 24.98,
+  "fim": 25.1
+ },
+ {
+  "palavra": "vem",
+  "ini": 25.1,
+  "fim": 25.3
+ },
+ {
+  "palavra": "escolher",
+  "ini": 25.3,
+  "fim": 25.62
+ },
+ {
+  "palavra": "o",
+  "ini": 25.62,
+  "fim": 25.64
+ },
+ {
+  "palavra": "seu",
+  "ini": 25.64,
+  "fim": 25.74
+ },
+ {
+  "palavra": "tema.",
+  "ini": 25.74,
+  "fim": 26.0
+ }
+]
