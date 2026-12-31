@@ -24,7 +24,7 @@ python3 scripts/gerador_real.py
 python3 scripts/montagem.py v2
 ```
 
-## v3 — prévia 15 s `video/v3/previa_15s_etiquetas_v3.mp4`
+## v3 — `video/v3/criativo_etiquetas_v3.mp4` (26,2 s, -16 LUFS; prévia `previa_15s_etiquetas_v3.mp4`)
 Narração nova (`gravacoes/narracao_v3.mp3`). Abertura diferente da v2: folhas nas mãos (`produto_5.mp4`) com "FOLHA DE ETIQUETAS / PRONTA COM NOME E TEMA"; topo "GERADOR DE ETIQUETAS / FOLHA PRONTA POR R$10". Cena nova `g_dificil` (folha em branco recebendo uma etiqueta de cada vez). Sem o som de caixa registradora no preço (`"sem_chaching": true` no `cenas.json`).
 ```bash
 python3 scripts/graficos.py dificil
