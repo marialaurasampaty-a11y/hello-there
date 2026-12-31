@@ -1,0 +1,91 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "MÃE, O DINHEIRO ACABA",
+   "ANTES DO MÊS?"
+  ],
+  "ate_s": 3.0
+ },
+ "frase_topo": [
+  "ETIQUETAS ESCOLARES",
+  "FAÇA E VENDA DE CASA"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Mãe,",
+   "arquivo": "gravacoes/produto_1.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 12,
+   "palavra": "Existe",
+   "arquivo": "gravacoes/g_cel_gerador.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 31,
+   "palavra": "Eu",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 48,
+   "palavra": "E",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 59,
+   "palavra": "Aqui",
+   "arquivo": "gravacoes/g_folha_lucas.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 63,
+   "palavra": "Você",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 69,
+   "palavra": "escolha",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 72,
+   "palavra": "e",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 78,
+   "palavra": "Aí",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 82,
+   "palavra": "cortar",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 2.8
+  },
+  {
+   "palavra_idx": 85,
+   "palavra": "E",
+   "card": true
+  }
+ ]
+}
