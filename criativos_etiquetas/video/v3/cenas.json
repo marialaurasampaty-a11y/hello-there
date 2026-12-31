@@ -1,0 +1,74 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "FOLHA DE ETIQUETAS",
+   "PRONTA COM NOME E TEMA"
+  ],
+  "ate_s": 4.28
+ },
+ "frase_topo": [
+  "GERADOR DE ETIQUETAS",
+  "FOLHA PRONTA POR R$10"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Olha",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 15,
+   "palavra": "Se",
+   "arquivo": "gravacoes/produto_1.mp4",
+   "ss": 0.6
+  },
+  {
+   "palavra_idx": 29,
+   "palavra": "O",
+   "arquivo": "gravacoes/g_dificil.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 46,
+   "palavra": "Com",
+   "arquivo": "gravacoes/gerador_whatsapp_tela_cheia.mp4",
+   "ss": 3.0
+  },
+  {
+   "palavra_idx": 61,
+   "palavra": "Digitou",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 64,
+   "palavra": "escolheu",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 67,
+   "palavra": "a",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 72,
+   "palavra": "E",
+   "card": true
+  }
+ ],
+ "sem_chaching": true
+}

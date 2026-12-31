@@ -186,7 +186,7 @@ def norm(src, dst, I=-16, TP=-1.5):
 def mix():
     voz = os.path.join(V, 'voz_norm.wav'); norm(os.path.join(V, 'narracao_cortada.wav'), voz)
     I_m, _ = lufs(os.path.join(V, 'musica.wav')); g_m = (-16 - 18) - I_m          # música ~18 dB abaixo da voz
-    sfx = [(t, 'whoosh.wav', -15) for t in CUTS] + ([(SEAL_T - 0.02, 'chaching.wav', -9)] if SEAL_T < T else [])
+    sfx = [(t, 'whoosh.wav', -15) for t in CUTS] + ([(SEAL_T - 0.02, 'chaching.wav', -9)] if SEAL_T < T and not CFG.get('sem_chaching') else [])
     inputs = ['-i', voz, '-i', os.path.join(V, 'musica.wav')]
     for _, f, _ in sfx: inputs += ['-i', os.path.join(V, f)]
     fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={T:.3f},asplit=2[v][sc]",

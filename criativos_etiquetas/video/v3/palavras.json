@@ -1,0 +1,492 @@
+[
+ {
+  "palavra": "Olha",
+  "ini": 0.0,
+  "fim": 0.2
+ },
+ {
+  "palavra": "essa",
+  "ini": 0.2,
+  "fim": 0.36
+ },
+ {
+  "palavra": "folha",
+  "ini": 0.36,
+  "fim": 0.64
+ },
+ {
+  "palavra": "de",
+  "ini": 0.64,
+  "fim": 0.7
+ },
+ {
+  "palavra": "etiquetas",
+  "ini": 0.7,
+  "fim": 1.08
+ },
+ {
+  "palavra": "prontinha,",
+  "ini": 1.08,
+  "fim": 1.82
+ },
+ {
+  "palavra": "com",
+  "ini": 1.94,
+  "fim": 2.02
+ },
+ {
+  "palavra": "nome",
+  "ini": 2.02,
+  "fim": 2.36
+ },
+ {
+  "palavra": "e",
+  "ini": 2.36,
+  "fim": 2.56
+ },
+ {
+  "palavra": "tema,",
+  "ini": 2.56,
+  "fim": 2.86
+ },
+ {
+  "palavra": "só",
+  "ini": 3.04,
+  "fim": 3.2
+ },
+ {
+  "palavra": "esperando",
+  "ini": 3.2,
+  "fim": 3.52
+ },
+ {
+  "palavra": "pra",
+  "ini": 3.52,
+  "fim": 3.7
+ },
+ {
+  "palavra": "ser",
+  "ini": 3.7,
+  "fim": 3.8
+ },
+ {
+  "palavra": "entregue.",
+  "ini": 3.8,
+  "fim": 4.24
+ },
+ {
+  "palavra": "Se",
+  "ini": 4.28,
+  "fim": 4.36
+ },
+ {
+  "palavra": "você",
+  "ini": 4.36,
+  "fim": 4.5
+ },
+ {
+  "palavra": "procura",
+  "ini": 4.5,
+  "fim": 4.8
+ },
+ {
+  "palavra": "uma",
+  "ini": 4.8,
+  "fim": 4.9
+ },
+ {
+  "palavra": "renda",
+  "ini": 4.9,
+  "fim": 5.12
+ },
+ {
+  "palavra": "extra,",
+  "ini": 5.12,
+  "fim": 5.42
+ },
+ {
+  "palavra": "dá",
+  "ini": 5.52,
+  "fim": 5.58
+ },
+ {
+  "palavra": "pra",
+  "ini": 5.58,
+  "fim": 5.68
+ },
+ {
+  "palavra": "fazer",
+  "ini": 5.68,
+  "fim": 5.88
+ },
+ {
+  "palavra": "igual",
+  "ini": 5.88,
+  "fim": 6.18
+ },
+ {
+  "palavra": "aí",
+  "ini": 6.18,
+  "fim": 6.38
+ },
+ {
+  "palavra": "na",
+  "ini": 6.38,
+  "fim": 6.46
+ },
+ {
+  "palavra": "sua",
+  "ini": 6.46,
+  "fim": 6.58
+ },
+ {
+  "palavra": "casa.",
+  "ini": 6.58,
+  "fim": 6.84
+ },
+ {
+  "palavra": "O",
+  "ini": 7.06,
+  "fim": 7.16
+ },
+ {
+  "palavra": "difícil",
+  "ini": 7.16,
+  "fim": 7.38
+ },
+ {
+  "palavra": "sempre",
+  "ini": 7.38,
+  "fim": 7.9
+ },
+ {
+  "palavra": "foi",
+  "ini": 7.9,
+  "fim": 8.12
+ },
+ {
+  "palavra": "a",
+  "ini": 8.12,
+  "fim": 8.18
+ },
+ {
+  "palavra": "montagem.",
+  "ini": 8.18,
+  "fim": 8.66
+ },
+ {
+  "palavra": "Abrir",
+  "ini": 8.8,
+  "fim": 9.06
+ },
+ {
+  "palavra": "o",
+  "ini": 9.06,
+  "fim": 9.12
+ },
+ {
+  "palavra": "Canva,",
+  "ini": 9.12,
+  "fim": 9.52
+ },
+ {
+  "palavra": "procurar",
+  "ini": 9.56,
+  "fim": 9.82
+ },
+ {
+  "palavra": "desenho,",
+  "ini": 9.82,
+  "fim": 10.4
+ },
+ {
+  "palavra": "alinhar",
+  "ini": 10.46,
+  "fim": 10.7
+ },
+ {
+  "palavra": "um",
+  "ini": 10.7,
+  "fim": 10.82
+ },
+ {
+  "palavra": "nome",
+  "ini": 10.82,
+  "fim": 11.08
+ },
+ {
+  "palavra": "de",
+  "ini": 11.08,
+  "fim": 11.2
+ },
+ {
+  "palavra": "cada",
+  "ini": 11.2,
+  "fim": 11.32
+ },
+ {
+  "palavra": "vez.",
+  "ini": 11.32,
+  "fim": 11.64
+ },
+ {
+  "palavra": "Com",
+  "ini": 11.92,
+  "fim": 12.0
+ },
+ {
+  "palavra": "o",
+  "ini": 12.0,
+  "fim": 12.08
+ },
+ {
+  "palavra": "gerador",
+  "ini": 12.08,
+  "fim": 12.34
+ },
+ {
+  "palavra": "de",
+  "ini": 12.34,
+  "fim": 12.44
+ },
+ {
+  "palavra": "etiquetas,",
+  "ini": 12.44,
+  "fim": 12.86
+ },
+ {
+  "palavra": "você",
+  "ini": 12.88,
+  "fim": 13.02
+ },
+ {
+  "palavra": "não",
+  "ini": 13.02,
+  "fim": 13.1
+ },
+ {
+  "palavra": "precisa",
+  "ini": 13.1,
+  "fim": 13.3
+ },
+ {
+  "palavra": "de",
+  "ini": 13.3,
+  "fim": 13.5
+ },
+ {
+  "palavra": "nada",
+  "ini": 13.5,
+  "fim": 13.78
+ },
+ {
+  "palavra": "disso.",
+  "ini": 13.78,
+  "fim": 14.12
+ },
+ {
+  "palavra": "Faz",
+  "ini": 14.28,
+  "fim": 14.4
+ },
+ {
+  "palavra": "tudo",
+  "ini": 14.4,
+  "fim": 14.76
+ },
+ {
+  "palavra": "dentro",
+  "ini": 14.76,
+  "fim": 15.02
+ },
+ {
+  "palavra": "dele.",
+  "ini": 15.02,
+  "fim": 15.32
+ },
+ {
+  "palavra": "Digitou",
+  "ini": 15.42,
+  "fim": 15.76
+ },
+ {
+  "palavra": "o",
+  "ini": 15.76,
+  "fim": 15.8
+ },
+ {
+  "palavra": "nome,",
+  "ini": 15.8,
+  "fim": 16.04
+ },
+ {
+  "palavra": "escolheu",
+  "ini": 16.16,
+  "fim": 16.56
+ },
+ {
+  "palavra": "o",
+  "ini": 16.56,
+  "fim": 16.56
+ },
+ {
+  "palavra": "tema,",
+  "ini": 16.56,
+  "fim": 16.76
+ },
+ {
+  "palavra": "a",
+  "ini": 16.96,
+  "fim": 17.04
+ },
+ {
+  "palavra": "folha",
+  "ini": 17.04,
+  "fim": 17.34
+ },
+ {
+  "palavra": "inteira",
+  "ini": 17.34,
+  "fim": 17.86
+ },
+ {
+  "palavra": "sai",
+  "ini": 17.86,
+  "fim": 18.0
+ },
+ {
+  "palavra": "pronta.",
+  "ini": 18.0,
+  "fim": 18.36
+ },
+ {
+  "palavra": "E",
+  "ini": 18.48,
+  "fim": 18.54
+ },
+ {
+  "palavra": "ele",
+  "ini": 18.54,
+  "fim": 18.62
+ },
+ {
+  "palavra": "está",
+  "ini": 18.62,
+  "fim": 18.74
+ },
+ {
+  "palavra": "no",
+  "ini": 18.74,
+  "fim": 18.82
+ },
+ {
+  "palavra": "valor",
+  "ini": 18.82,
+  "fim": 19.02
+ },
+ {
+  "palavra": "de",
+  "ini": 19.02,
+  "fim": 19.18
+ },
+ {
+  "palavra": "R$10.",
+  "ini": 19.18,
+  "fim": 19.74
+ },
+ {
+  "palavra": "Você",
+  "ini": 20.08,
+  "fim": 20.2
+ },
+ {
+  "palavra": "paga",
+  "ini": 20.2,
+  "fim": 20.44
+ },
+ {
+  "palavra": "uma",
+  "ini": 20.44,
+  "fim": 20.64
+ },
+ {
+  "palavra": "vez",
+  "ini": 20.64,
+  "fim": 20.9
+ },
+ {
+  "palavra": "e",
+  "ini": 20.9,
+  "fim": 21.1
+ },
+ {
+  "palavra": "usa em",
+  "ini": 21.1,
+  "fim": 21.38
+ },
+ {
+  "palavra": "todos",
+  "ini": 21.38,
+  "fim": 21.66
+ },
+ {
+  "palavra": "os",
+  "ini": 21.66,
+  "fim": 21.84
+ },
+ {
+  "palavra": "pedidos.",
+  "ini": 21.84,
+  "fim": 22.22
+ },
+ {
+  "palavra": "Toca",
+  "ini": 22.44,
+  "fim": 22.64
+ },
+ {
+  "palavra": "no",
+  "ini": 22.64,
+  "fim": 22.72
+ },
+ {
+  "palavra": "botão",
+  "ini": 22.72,
+  "fim": 22.92
+ },
+ {
+  "palavra": "abaixo",
+  "ini": 22.92,
+  "fim": 23.32
+ },
+ {
+  "palavra": "e",
+  "ini": 23.32,
+  "fim": 23.4
+ },
+ {
+  "palavra": "faz",
+  "ini": 23.4,
+  "fim": 23.54
+ },
+ {
+  "palavra": "a",
+  "ini": 23.54,
+  "fim": 23.66
+ },
+ {
+  "palavra": "sua",
+  "ini": 23.66,
+  "fim": 23.74
+ },
+ {
+  "palavra": "primeira",
+  "ini": 23.74,
+  "fim": 24.14
+ },
+ {
+  "palavra": "folha.",
+  "ini": 24.14,
+  "fim": 24.52
+ }
+]

@@ -104,7 +104,37 @@ def digitando_f(nome='Lucas', t_tipo=(0.25, 1.4), t_tema=1.75, t_gerar=2.2, t_fo
         return im
     return f
 
+
+def dificil_f():
+    """jeito antigo: folha em branco recebendo uma etiqueta de cada vez, torta, com relógio correndo"""
+    src = Image.open(os.path.join(PG, 'lucas-1.jpg')).convert('RGB'); W, H = src.size
+    lab = src.crop((int(W * 0.035), int(H * 0.05), int(W * 0.49), int(H * 0.155))).resize((270, 83), Image.LANCZOS).convert('RGBA')
+    m = Image.new('L', lab.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, lab.width - 1, lab.height - 1), 16, fill=255); lab.putalpha(m)
+    FW, FH = 700, 990; rng = random.Random(4)
+    slots = [(50 + (k % 2) * 330 + rng.randint(-20, 20), 90 + (k // 2) * 140 + rng.randint(-18, 18), rng.uniform(-9, 9)) for k in range(12)]
+    RED = (226, 54, 54)
+    def f(t):
+        im = BG.copy(); folha = Image.new('RGBA', (FW, FH), (255, 255, 255, 255)); d = ImageDraw.Draw(folha)
+        for gx in range(0, FW, 50): d.line((gx, 0, gx, FH), fill=(235, 238, 245), width=2)
+        for gy in range(0, FH, 50): d.line((0, gy, FW, gy), fill=(235, 238, 245), width=2)
+        n = int(t / 0.45)
+        for k, (x, y, r) in enumerate(slots[:n]):
+            u = min(1, (t - k * 0.45) / 0.25); l2 = lab.rotate(r, expand=True, resample=Image.BICUBIC)
+            if u < 1: l2 = l2.resize((max(2, int(l2.width * lerp(1.4, 1, u))), max(2, int(l2.height * lerp(1.4, 1, u)))))
+            folha.alpha_composite(l2, (int(x + 135 - l2.width / 2), int(y + 42 - l2.height / 2)))
+        mk = Image.new('L', (FW, FH), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, FW - 1, FH - 1), 18, fill=255); folha.putalpha(mk)
+        place(im, folha, 540, 1010, s=0.9, rot=-2)
+        # relógio
+        cx, cy, R = 880, 1300, 82; d2 = ImageDraw.Draw(im)
+        d2.ellipse((cx - R - 8, cy - R - 8, cx + R + 8, cy + R + 8), fill=RED); d2.ellipse((cx - R, cy - R, cx + R, cy + R), fill=WHITE)
+        a = t * 2.4; d2.line((cx, cy, cx + 0.8 * R * math.sin(a), cy - 0.8 * R * math.cos(a)), fill=NAVY, width=9)
+        b = t * 0.2; d2.line((cx, cy, cx + 0.5 * R * math.sin(b), cy - 0.5 * R * math.cos(b)), fill=NAVY, width=12); d2.ellipse((cx - 10, cy - 10, cx + 10, cy + 10), fill=NAVY)
+        pl = pill('UM NOME DE CADA VEZ', 64, fill=RED, sombra=(150, 30, 30)); place(im, pl, 540, 1500, s=back((t - 0.4) / 0.4) * (1 + 0.03 * math.sin(t * 5)))
+        return im
+    return f
+
 CENAS = {
+    'dificil': dificil_f(),
     'leque': leque_f('COM O NOME DA CRIANÇA'),
     'folha_lucas': folha_f('lucas', 'PRONTA PARA IMPRIMIR'),
     'digitando': digitando_f(),
