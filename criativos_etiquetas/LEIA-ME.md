@@ -59,7 +59,7 @@ python3 scripts/montagem.py v6 --ate 15   # prévia
 python3 scripts/montagem.py v6            # final
 ```
 
-## v7 — prévia 15 s `video/v7/previa_15s_etiquetas_v7.mp4`
+## v7 — `video/v7/criativo_etiquetas_v7.mp4` (30,2 s, -16 LUFS; prévia `previa_15s_etiquetas_v7.mp4`)
 Narração `gravacoes/narracao_v7.mp3` (para quem já vende etiqueta). Abertura: gerador no celular em tela cheia, escolhendo o estilo da letra (`gerador_whatsapp_tela_cheia.mp4` a partir de 5,5 s) e "VOCÊ JÁ VENDE / ETIQUETA ESCOLAR?"; topo "GERADOR DE ETIQUETAS / SEM CANVA ATÉ TARDE". Sem som de caixa registradora. Whisper corrigido: "vem de"→"vende", "nem sagem"→"mensagem", "peça"→"pressa".
 ```bash
 python3 scripts/audio_synth.py 30 v7
