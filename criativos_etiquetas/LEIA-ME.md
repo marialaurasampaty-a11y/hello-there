@@ -50,3 +50,11 @@ python3 scripts/audio_synth.py 30 v5
 python3 scripts/montagem.py v5 --ate 15   # prévia
 python3 scripts/montagem.py v5            # final
 ```
+
+## v6 — prévia 15 s `video/v6/previa_15s_etiquetas_v6.mp4`
+Narração `gravacoes/narracao_v6.mp3` (renda extra na volta às aulas). Abertura: folha rosa nas mãos (`produto_4.mp4`) com "IDEIA DE RENDA EXTRA / NA VOLTA ÀS AULAS"; topo "GERADOR DE ETIQUETAS / SEM SABER DESENHAR". Sem som de caixa registradora.
+```bash
+python3 scripts/audio_synth.py 30 v6
+python3 scripts/montagem.py v6 --ate 15   # prévia
+python3 scripts/montagem.py v6            # final
+```

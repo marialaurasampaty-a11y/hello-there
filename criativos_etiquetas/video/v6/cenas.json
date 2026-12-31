@@ -1,0 +1,92 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "IDEIA DE RENDA EXTRA",
+   "NA VOLTA ÀS AULAS"
+  ],
+  "ate_s": 4.4
+ },
+ "frase_topo": [
+  "GERADOR DE ETIQUETAS",
+  "SEM SABER DESENHAR"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Se",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 18,
+   "palavra": "Criança",
+   "arquivo": "gravacoes/produto_1.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 26,
+   "palavra": "o",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 37,
+   "palavra": "E",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 45,
+   "palavra": "Ah,",
+   "arquivo": "gravacoes/produto_2.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 54,
+   "palavra": "E",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 2.8
+  },
+  {
+   "palavra_idx": 57,
+   "palavra": "No",
+   "arquivo": "gravacoes/gerador_whatsapp_tela_cheia.mp4",
+   "ss": 2.0
+  },
+  {
+   "palavra_idx": 69,
+   "palavra": "Põe",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 72,
+   "palavra": "escolha",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 76,
+   "palavra": "a",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 83,
+   "palavra": "Ele",
+   "card": true
+  }
+ ],
+ "sem_chaching": true
+}
