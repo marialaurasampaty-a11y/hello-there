@@ -43,7 +43,7 @@ python3 scripts/montagem.py v4 --ate 15   # prévia
 python3 scripts/montagem.py v4            # final
 ```
 
-## v5 — prévia 15 s `video/v5/previa_15s_etiquetas_v5.mp4`
+## v5 — `video/v5/criativo_etiquetas_v5.mp4` (29,1 s, -16 LUFS; prévia `previa_15s_etiquetas_v5.mp4`)
 Narração `gravacoes/narracao_v5.mp3` (volta às aulas). Abertura: celular com a folha do Pedro (`produto_2.mp4`) e "PRIMEIRO DIA DE AULA / TUDO COM O NOME DELA"; topo "GERADOR DE ETIQUETAS / SEM CANVA, POR R$10". Sem som de caixa registradora.
 ```bash
 python3 scripts/audio_synth.py 30 v5
