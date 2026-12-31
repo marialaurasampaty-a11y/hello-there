@@ -1,0 +1,104 @@
+{
+ "frase_inicio": {
+  "linhas": [
+   "PRIMEIRO DIA DE AULA",
+   "TUDO COM O NOME DELA"
+  ],
+  "ate_s": 6.52
+ },
+ "frase_topo": [
+  "GERADOR DE ETIQUETAS",
+  "SEM CANVA, POR R$10"
+ ],
+ "cor_caixa": [
+  37,
+  99,
+  235
+ ],
+ "selo_linha1": "SÓ",
+ "preco": "R$10",
+ "selo_linha3": "pagamento único",
+ "botao": "TESTE AGORA",
+ "cauda_s": 1.5,
+ "legenda_y": 1650,
+ "cenas": [
+  {
+   "palavra_idx": 0,
+   "palavra": "Imagine",
+   "arquivo": "gravacoes/produto_2.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 6,
+   "palavra": "A",
+   "arquivo": "gravacoes/produto_1.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 18,
+   "palavra": "numa",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 25,
+   "palavra": "Se",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 35,
+   "palavra": "O",
+   "arquivo": "gravacoes/produto_4.mp4",
+   "ss": 0.0
+  },
+  {
+   "palavra_idx": 44,
+   "palavra": "e",
+   "arquivo": "gravacoes/produto_5.mp4",
+   "ss": 2.5
+  },
+  {
+   "palavra_idx": 52,
+   "palavra": "Com",
+   "arquivo": "gravacoes/gerador_whatsapp_tela_cheia.mp4",
+   "ss": 5.0
+  },
+  {
+   "palavra_idx": 67,
+   "palavra": "Digita",
+   "arquivo": "gravacoes/g_pc_nome.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 70,
+   "palavra": "escolha",
+   "arquivo": "gravacoes/g_pc_tema.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 74,
+   "palavra": "a",
+   "arquivo": "gravacoes/g_pc_pdf.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 78,
+   "palavra": "Próximo",
+   "arquivo": "gravacoes/g_pc_galeria.mp4",
+   "ss": 0
+  },
+  {
+   "palavra_idx": 80,
+   "palavra": "Troca",
+   "arquivo": "gravacoes/produto_3.mp4",
+   "ss": 2.5
+  },
+  {
+   "palavra_idx": 85,
+   "palavra": "São",
+   "card": true
+  }
+ ],
+ "sem_chaching": true
+}
